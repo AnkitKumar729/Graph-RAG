@@ -4,11 +4,11 @@
 
 Normal RAG (vector search) finds text that *looks like* the question, so it fails when the answer needs two facts from two different files. This project stores every fact as a link in a knowledge graph, walks from the names in the question to the answer, and merges that with normal search. On 66 test questions it answered **31 of 33 multi-step questions** (normal RAG: 18) and **63 of 66 overall** (normal RAG: 50).
 
-## The problem and the fix in 10 seconds
+## GraphRAG in 24 seconds, with a simple example
 
-![10-second demo: normal search cannot answer, GraphRAG follows QA Team → QMS Portal → Django](media/problem_and_fix_10s.gif)
+![Simple example: "Riya's brother is Aman" (File 1) and "Aman studies at IIT Delhi" (File 2). Normal search finds only File 1; GraphRAG walks Riya to Aman to IIT Delhi and answers.](media/graphrag_simple_example.gif)
 
-The animation plays by itself and has no sound. Download the MP4: [media/problem_and_fix_10s.mp4](media/problem_and_fix_10s.mp4?raw=true)
+Two facts sit in two different files. Normal search keeps only the text that looks like the question, so it finds File 1 and misses File 2. GraphRAG stores each fact as a link and walks Riya → Aman → IIT Delhi, then answers with both files cited. The animation plays by itself and has no sound. Download the MP4: [media/graphrag_simple_example.mp4](media/graphrag_simple_example.mp4?raw=true)
 
 ## Presentation
 
@@ -35,7 +35,7 @@ The animation plays by itself and has no sound. Download the MP4: [media/problem
 | `frontend/` | React + Cytoscape.js web page (chat, reasoning graph, full graph) |
 | `data/documents/` | The 8 documents the system answers from (6 about a made-up company "TechNova", 2 distractors) |
 | `docs/` | Architecture, graph schema and evaluation method |
-| `presentation/`, `media/`, `screenshots/` | The slides, the 10-second video and the screenshots above |
+| `presentation/`, `media/`, `screenshots/` | The slides, the simple-example video and the screenshots above |
 
 No API key is stored in this repository. To run it, copy `backend/.env.example` to `backend/.env` and put your own key in `LLM_API_KEY` (or use `LLM_PROVIDER="ollama"` to run a local model with no key). `.env` is listed in `.gitignore`, so it is never uploaded.
 
