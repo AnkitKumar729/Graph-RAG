@@ -1,0 +1,2562 @@
+{
+  "settings": {
+    "top_k": 2,
+    "model": "qwen/qwen3.8-27b",
+    "graph_backend": "local",
+    "systems": {
+      "vector": {
+        "mode": "vector",
+        "FACT_RANKING": "similarity",
+        "STRICT_PROMPT": false,
+        "ANSWER_CHECK": false
+      },
+      "hybrid-v1": {
+        "mode": "hybrid",
+        "FACT_RANKING": "similarity",
+        "STRICT_PROMPT": false,
+        "ANSWER_CHECK": false
+      },
+      "hybrid": {
+        "mode": "hybrid",
+        "FACT_RANKING": "chain",
+        "STRICT_PROMPT": true,
+        "ANSWER_CHECK": true
+      }
+    }
+  },
+  "complete": true,
+  "results": [
+    {
+      "id": "D1",
+      "category": "direct",
+      "question": "What database does the RMA Portal use?",
+      "expected": [
+        "PostgreSQL"
+      ],
+      "set": "original",
+      "answers": {
+        "vector": "The RMA Portal uses PostgreSQL for its main database [S1]. It also utilizes Redis for temporary caching [S1].",
+        "hybrid-v1": "The RMA Portal uses PostgreSQL as its database [F1] [F2] [S1]. It also utilizes Redis for temporary caching [F8] [S1].",
+        "hybrid": "The RMA Portal uses PostgreSQL as its database [F1] [F5]. It stores operational data in PostgreSQL [S1]."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 41.9,
+        "hybrid-v1": 118.4,
+        "hybrid": 47.6
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D2",
+      "category": "direct",
+      "question": "What framework does the RMA Portal use?",
+      "expected": [
+        "FastAPI"
+      ],
+      "set": "original",
+      "answers": {
+        "vector": "The RMA Portal uses FastAPI as its web framework. [S1]",
+        "hybrid-v1": "The RMA Portal uses FastAPI as its web framework [F5] [S1]. It is also written in Python [F3] [S1].",
+        "hybrid": "The RMA Portal uses FastAPI as its web framework [F2] [S1]. It is also written in Python [F1] [F6] [S1]."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 7.3,
+        "hybrid-v1": 58.0,
+        "hybrid": 45.4
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D3",
+      "category": "direct",
+      "question": "What language is the RMA Portal backend written in?",
+      "expected": [
+        "Python"
+      ],
+      "set": "original",
+      "answers": {
+        "vector": "The RMA Portal backend is written in Python. [S1]",
+        "hybrid-v1": "The RMA Portal backend is written in Python [F1] [S1]. It also uses FastAPI as its web framework [F6] [S1].",
+        "hybrid": "The RMA Portal backend is written in Python. [F1] [S1]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 8.9,
+        "hybrid-v1": 71.3,
+        "hybrid": 47.8
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D4",
+      "category": "direct",
+      "question": "Who is the manager of Rahul Sharma?",
+      "expected": [
+        "Priya Mehta"
+      ],
+      "set": "original",
+      "answers": {
+        "vector": "Rahul Sharma reports to Priya Mehta, who is the manager of the AI Team. [S1]",
+        "hybrid-v1": "Rahul Sharma reports to Priya Mehta, who is the manager of the AI Team [F4] [F12] [S1].",
+        "hybrid": "Rahul Sharma reports to Priya Mehta [F1]. Priya Mehta is the manager of the AI Team [F4], and Rahul Sharma works in the AI Team [F3]. Therefore, Priya Mehta is the manager of Rahul Sharma.\n\n[1] [F1] [F4] [F3]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 5.8,
+        "hybrid-v1": 42.1,
+        "hybrid": 26.4
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D5",
+      "category": "direct",
+      "question": "Which team does Rahul Sharma work in?",
+      "expected": [
+        "AI Team"
+      ],
+      "set": "original",
+      "answers": {
+        "vector": "Rahul Sharma works in the AI Team. [S2]",
+        "hybrid-v1": "Rahul Sharma works in the AI Team [F2] [S1]. He is identified as the lead AI Engineer in this team [S1].",
+        "hybrid": "Rahul Sharma works in the AI Team [F1] [S1]. He is also listed as part of the Backend Team [F2], but the document explicitly identifies him as the lead AI Engineer in the AI Team [S1]."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 5.9,
+        "hybrid-v1": 25.8,
+        "hybrid": 25.5
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D6",
+      "category": "direct",
+      "question": "Who leads the Backend Team?",
+      "expected": [
+        "Arjun Singh"
+      ],
+      "set": "original",
+      "answers": {
+        "vector": "Arjun Singh leads the Backend Team [S2].",
+        "hybrid-v1": "Arjun Singh leads the Backend Team [F1]. This is confirmed by the document excerpt stating, \"Arjun Singh leads the Backend Team\" [S1].",
+        "hybrid": "Arjun Singh leads the Backend Team [F1]. This is confirmed by the document excerpt stating, \"Arjun Singh leads the Backend Team\" [S1]."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.8,
+        "hybrid-v1": 25.9,
+        "hybrid": 25.7
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D7",
+      "category": "direct",
+      "question": "Who does Arjun Singh report to?",
+      "expected": [
+        "Vikram Kapoor"
+      ],
+      "set": "original",
+      "answers": {
+        "vector": "The provided context does not state who Arjun Singh reports to. It only mentions that Rohan Das reports to Arjun Singh [S2].\n\nI could not find this information in the uploaded documents.",
+        "hybrid-v1": "Arjun Singh reports to Vikram Kapoor [F2]. This is confirmed by the document excerpt stating that Vikram Kapoor is the Engineering Manager and Rohan Das (who reports to Arjun Singh) is part of the Backend Team led by Arjun [S1].",
+        "hybrid": "Arjun Singh reports to Vikram Kapoor [F2]. This is confirmed by the document excerpt stating that Vikram Kapoor is the Engineering Manager and Rohan Das (who reports to Arjun Singh) is part of the Backend Team led by Arjun [S1]."
+      },
+      "correct": {
+        "vector": false,
+        "vector:no-check": false,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 5.9,
+        "hybrid-v1": 42.2,
+        "hybrid": 27.1
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D8",
+      "category": "direct",
+      "question": "Which database does the QMS Portal use?",
+      "expected": [
+        "PostgreSQL"
+      ],
+      "set": "original",
+      "answers": {
+        "vector": "The QMS Portal uses PostgreSQL for its main database [S1]. It also utilizes Redis for background task queues [S1].",
+        "hybrid-v1": "The QMS Portal uses PostgreSQL as its main database [F2, F3, S1]. It also utilizes Redis for background task queues [F9, S1].",
+        "hybrid": "The QMS Portal uses PostgreSQL as its main database [F2, F6, S1]. It also utilizes Redis for background task queues [F4, S1]."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 5.9,
+        "hybrid-v1": 41.9,
+        "hybrid": 37.5
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D9",
+      "category": "direct",
+      "question": "Which framework does the QMS Portal use?",
+      "expected": [
+        "Django"
+      ],
+      "set": "original",
+      "answers": {
+        "vector": "The QMS Portal uses Django as its web framework. [S1] [S2]",
+        "hybrid-v1": "The QMS Portal uses the Django framework. [F5][F6][S1]",
+        "hybrid": "The QMS Portal uses the Django framework. [F2] [F8] [S1]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 5.8,
+        "hybrid-v1": 38.1,
+        "hybrid": 41.7
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D10",
+      "category": "direct",
+      "question": "Which person designed the AI search feature for the RMA Portal?",
+      "expected": [
+        "Rahul Sharma"
+      ],
+      "set": "original",
+      "answers": {
+        "vector": "Rahul Sharma designed the AI search feature for the RMA Portal [S1][S2].",
+        "hybrid-v1": "Rahul Sharma designed the AI search feature for the RMA Portal [F2] [S1] [S2].",
+        "hybrid": "Rahul Sharma designed the AI search feature for the RMA Portal [F1] [S1] [S2]."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 8.7,
+        "hybrid-v1": 54.2,
+        "hybrid": 42.6
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D11",
+      "category": "direct",
+      "question": "Which application uses Django?",
+      "expected": [
+        "QMS Portal"
+      ],
+      "set": "original",
+      "answers": {
+        "vector": "The QMS Portal uses Django. [S1]",
+        "hybrid-v1": "The applications that use Django are the **QMS Portal** and **Inspection Cloud**.\n\n*   **QMS Portal**: [F5] states it uses Django, and [F6] states it is built with Django.\n*   **Inspection Cloud**: [F10] states it is built with Django.\n\n[F5, F6, F10]",
+        "hybrid": "The QMS Portal uses Django [F5]. Additionally, the Inspection Cloud is built with Django [F30].\n\nI could not find this information in the uploaded documents."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 15.1,
+        "hybrid-v1": 55.4,
+        "hybrid": 35.5
+      },
+      "checked": {}
+    },
+    {
+      "id": "D12",
+      "category": "direct",
+      "question": "Which application uses FastAPI as its backend framework?",
+      "expected": [
+        "RMA Portal",
+        "HRMS Portal"
+      ],
+      "set": "original",
+      "answers": {
+        "vector": "The RMA Portal and the HRMS Portal use FastAPI as their backend framework. [S1] [S2]",
+        "hybrid-v1": "The applications that use FastAPI as their backend framework are the RMA Portal, HRMS Portal, and Returns Hub. This is supported by the facts [F7], [F10], and the document excerpt stating that the RMA Portal and HRMS Portal use FastAPI for their backends [S1].\n\n[F7] [F10] [S1]",
+        "hybrid": "The HRMS Portal, RMA Portal, and Returns Hub all use FastAPI as their backend framework. [F6, F7, F9, S1, S2]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.0,
+        "hybrid-v1": 52.3,
+        "hybrid": 46.7
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D13",
+      "category": "direct",
+      "question": "Which application uses React for its frontend?",
+      "expected": [
+        "HRMS Portal"
+      ],
+      "set": "original",
+      "answers": {
+        "vector": "The HRMS Portal uses React for its frontend. [S2]",
+        "hybrid-v1": "The HRMS Portal uses React for its frontend [F1] [S1].",
+        "hybrid": "The HRMS Portal uses React for its frontend [F1] [S1]."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.1,
+        "hybrid-v1": 27.3,
+        "hybrid": 21.3
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D14",
+      "category": "direct",
+      "set": "extended",
+      "question": "Who is the CTO of TechNova Solutions?",
+      "expected": [
+        "Meera Iyer"
+      ],
+      "answers": {
+        "vector": "Meera Iyer is the Chief Technology Officer (CTO) of TechNova Solutions [S2].",
+        "hybrid-v1": "Meera Iyer is the Chief Technology Officer (CTO) of TechNova Solutions [S1]. She also works at TechNova Solutions [F6].",
+        "hybrid": "Meera Iyer is the Chief Technology Officer (CTO) of TechNova Solutions [S1]. She works at the Bengaluru head office [F27]."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 7.3,
+        "hybrid-v1": 63.9,
+        "hybrid": 45.6
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D15",
+      "category": "direct",
+      "set": "extended",
+      "question": "What database does the Supplier Portal use?",
+      "expected": [
+        "MongoDB"
+      ],
+      "answers": {
+        "vector": "The Supplier Portal stores its data in MongoDB [S1].",
+        "hybrid-v1": "The Supplier Portal stores its data in MongoDB [F1] [S1].",
+        "hybrid": "The Supplier Portal stores its data in MongoDB [F2] [S1]."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 7.5,
+        "hybrid-v1": 36.6,
+        "hybrid": 27.3
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D16",
+      "category": "direct",
+      "set": "extended",
+      "question": "What is Pulse built on?",
+      "expected": [
+        "Kafka"
+      ],
+      "answers": {
+        "vector": "Pulse is built on Apache Kafka [S1].",
+        "hybrid-v1": "Pulse is built on Apache Kafka [F4]. This is also confirmed in the document excerpt stating, \"Pulse is built on Apache Kafka\" [S1].",
+        "hybrid": "Pulse is built on Apache Kafka [F1] [S1]."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 7.1,
+        "hybrid-v1": 41.9,
+        "hybrid": 36.2
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D17",
+      "category": "direct",
+      "set": "extended",
+      "question": "Who built the Field Service App?",
+      "expected": [
+        "Ananya Rao"
+      ],
+      "answers": {
+        "vector": "Ananya Rao built the Field Service App [S1].",
+        "hybrid-v1": "Ananya Rao built the Field Service App [F1] [S1].",
+        "hybrid": "Ananya Rao built the Field Service App [F1] [S1]."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.0,
+        "hybrid-v1": 38.3,
+        "hybrid": 24.8
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D18",
+      "category": "direct",
+      "set": "extended",
+      "question": "In which city is the head office of TechNova Solutions?",
+      "expected": [
+        "Bengaluru"
+      ],
+      "answers": {
+        "vector": "The head office of TechNova Solutions is located in Bengaluru. [S2]",
+        "hybrid-v1": "The head office of TechNova Solutions is located in Bengaluru. [F1] [S1]",
+        "hybrid": "The head office of TechNova Solutions is located in Bengaluru. [F1] [S1]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.1,
+        "hybrid-v1": 50.2,
+        "hybrid": 44.1
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "D19",
+      "category": "direct",
+      "set": "extended",
+      "question": "Which tool is used to monitor the TechNova portals?",
+      "expected": [
+        "Grafana"
+      ],
+      "answers": {
+        "vector": "The TechNova portals are monitored using Grafana dashboards. [S1]",
+        "hybrid-v1": "The TechNova portals are monitored using Grafana dashboards [S2]. The Data Platform Team owns this Grafana setup [S2].\n\nI could not find this information in the uploaded documents.",
+        "hybrid": "The TechNova portals are monitored using Grafana dashboards [S2]. The Data Platform Team owns this Grafana setup [S2]."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 8.0,
+        "hybrid-v1": 51.0,
+        "hybrid": 44.8
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M1",
+      "category": "multi-hop",
+      "question": "Which database is used by the framework used by the RMA Portal?",
+      "expected": [
+        "PostgreSQL"
+      ],
+      "set": "original",
+      "path": [
+        [
+          "RMA Portal",
+          "FastAPI"
+        ],
+        [
+          "RMA Portal",
+          "PostgreSQL"
+        ]
+      ],
+      "answers": {
+        "vector": "The RMA Portal uses the FastAPI framework [S1]. The RMA Portal stores its operational data in PostgreSQL [S1]. Therefore, the database used by the RMA Portal is PostgreSQL [S1].\n\n[Answer: PostgreSQL]",
+        "hybrid-v1": "The RMA Portal uses the FastAPI framework [F8]. According to the knowledge graph, FastAPI uses MongoDB [F24]. Therefore, the database used by the framework is MongoDB.\n\n[Note: While the RMA Portal itself stores data in PostgreSQL [F3], the specific question asks about the database associated with the *framework* (FastAPI), which is linked to MongoDB in fact F24.]\n\n[ F8, F24 ]",
+        "hybrid": "The RMA Portal uses the FastAPI framework [F4]. According to the knowledge graph, FastAPI uses PostgreSQL [F11]. Therefore, the database used by the framework is PostgreSQL.\n\n[ F4, F11 ]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.0,
+        "hybrid-v1": 44.2,
+        "hybrid": 37.2
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M2",
+      "category": "multi-hop",
+      "question": "Who manages the person who designed the RMA Portal AI search feature?",
+      "expected": [
+        "Priya Mehta"
+      ],
+      "set": "original",
+      "path": [
+        [
+          "Rahul Sharma",
+          "AI search feature"
+        ],
+        [
+          "Rahul Sharma",
+          "Priya Mehta"
+        ]
+      ],
+      "answers": {
+        "vector": "Based on the provided documents, **Rahul Sharma** designed the AI search feature for the RMA Portal [S1, S2]. However, the context does not contain information about who manages Rahul Sharma.\n\nI could not find this information in the uploaded documents.",
+        "hybrid-v1": "Based on the provided context, **Rahul Sharma** designed the AI search feature for the RMA Portal [F3, S1, S2]. The documents state that Rahul Sharma works in the **AI Team** [F28] and leads **Project Atlas** [F25, S1], but they do not specify who manages Rahul Sharma.\n\nI could not find this information in the uploaded documents.",
+        "hybrid": "The person who designed the RMA Portal AI search feature is Rahul Sharma [F2]. Rahul Sharma reports to Priya Mehta [F6]. Therefore, Priya Mehta manages the person who designed the feature.\n\n[ F2, F6 ]"
+      },
+      "correct": {
+        "vector": false,
+        "vector:no-check": false,
+        "hybrid-v1": false,
+        "hybrid-v1:no-check": false,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.3,
+        "hybrid-v1": 48.3,
+        "hybrid": 39.8
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M3",
+      "category": "multi-hop",
+      "question": "Which database is used by the application whose backend was designed by Arjun Singh?",
+      "expected": [
+        "PostgreSQL"
+      ],
+      "set": "original",
+      "path": [
+        [
+          "Arjun Singh",
+          "QMS Portal"
+        ],
+        [
+          "QMS Portal",
+          "PostgreSQL"
+        ]
+      ],
+      "answers": {
+        "vector": "Arjun Singh designed the backend architecture for the QMS Portal [S1]. The QMS Portal uses PostgreSQL for its main database [S1].\n\n[Answer: PostgreSQL]",
+        "hybrid-v1": "Arjun Singh designed the QMS Portal [F1]. The QMS Portal uses PostgreSQL as its main database [F18, S1].\n\nAnswer: PostgreSQL",
+        "hybrid": "Arjun Singh designed the QMS Portal [F1]. The QMS Portal uses PostgreSQL [F2] and stores its data in PostgreSQL [F9].\n\n[ F1, F2, F9, S1]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.1,
+        "hybrid-v1": 52.0,
+        "hybrid": 37.1
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M4",
+      "category": "multi-hop",
+      "question": "Which team is managed by the manager Rahul reports to?",
+      "expected": [
+        "AI Team"
+      ],
+      "set": "original",
+      "path": [
+        [
+          "Rahul Sharma",
+          "Priya Mehta"
+        ],
+        [
+          "Priya Mehta",
+          "AI Team"
+        ]
+      ],
+      "answers": {
+        "vector": "Rahul reports to Priya Mehta, who is the manager of the AI Team [S2]. Therefore, the team managed by the manager Rahul reports to is the AI Team [S2].\n\n[S2]",
+        "hybrid-v1": "Rahul Sharma reports to Priya Mehta [F4]. Priya Mehta manages the AI Team [F8]. Therefore, the team managed by the manager Rahul reports to is the AI Team.\n\n[F4], [F8]",
+        "hybrid": "Rahul Sharma reports to Priya Mehta [F1]. Priya Mehta manages the AI Team [F3]. Therefore, the team managed by the manager Rahul reports to is the AI Team.\n\n[F1, F3]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 5.9,
+        "hybrid-v1": 39.1,
+        "hybrid": 28.6
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M5",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "In which city does Rahul Sharma's team work?",
+      "expected": [
+        "Pune"
+      ],
+      "path": [
+        [
+          "Rahul Sharma",
+          "AI Team"
+        ],
+        [
+          "AI Team",
+          "Pune office"
+        ]
+      ],
+      "answers": {
+        "vector": "Rahul Sharma is the lead AI Engineer in the AI Team [S2]. The AI Team works from the Pune office [S1]. Therefore, Rahul Sharma's team works in Pune.\n\n[S1, S2]",
+        "hybrid-v1": "Rahul Sharma works in the AI Team [F2], and the AI Team works from the Pune office [F13, F15]. Therefore, his team works in Pune.\n\n[F2, F13, F15]",
+        "hybrid": "Rahul Sharma works in the AI Team [F1], and the AI Team works from the Pune office [F3]. Therefore, his team works in Pune.\n\n[F1, F3]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.1,
+        "hybrid-v1": 37.7,
+        "hybrid": 28.0
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M6",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Who does the manager of the AI Team report to?",
+      "expected": [
+        "Meera Iyer"
+      ],
+      "path": [
+        [
+          "Priya Mehta",
+          "AI Team"
+        ],
+        [
+          "Priya Mehta",
+          "Meera Iyer"
+        ]
+      ],
+      "answers": {
+        "vector": "Based on the provided documents, Priya Mehta is the manager of the AI Team [S2]. The text does not specify who Priya Mehta reports to; it only states that Rahul and Neha report to her [S2].\n\nI could not find this information in the uploaded documents.",
+        "hybrid-v1": "The manager of the AI Team is Priya Mehta [F2]. Priya Mehta reports to Meera Iyer [F21].\n\nAnswer: Meera Iyer.",
+        "hybrid": "The manager of the AI Team is Priya Mehta [F1]. Priya Mehta reports to Meera Iyer [F6].\n\nAnswer: Meera Iyer."
+      },
+      "correct": {
+        "vector": false,
+        "vector:no-check": false,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 5.8,
+        "hybrid-v1": 35.2,
+        "hybrid": 28.8
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M7",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Who does Arjun Singh's manager report to?",
+      "expected": [
+        "Meera Iyer"
+      ],
+      "path": [
+        [
+          "Arjun Singh",
+          "Vikram Kapoor"
+        ],
+        [
+          "Vikram Kapoor",
+          "Meera Iyer"
+        ]
+      ],
+      "answers": {
+        "vector": "Based on the provided context, Arjun Singh is identified as the manager of Rohan Das, who is a backend engineer in the Backend Team [S2]. The documents state that the Backend Team works from the Bengaluru head office [S2], but they do not specify who Arjun Singh reports to or who his manager is. Therefore, the chain of command above Arjun Singh is not provided in the text.\n\nI could not find this information in the uploaded documents.",
+        "hybrid-v1": "Arjun Singh's manager is Vikram Kapoor, as Arjun Singh reports to Vikram Kapoor [F3]. Vikram Kapoor reports to Meera Iyer [F7]. Therefore, Arjun Singh's manager reports to Meera Iyer.\n\n[Chain: Arjun Singh -> Vikram Kapoor -> Meera Iyer]",
+        "hybrid": "Arjun Singh reports to Vikram Kapoor [F2]. Vikram Kapoor reports to Meera Iyer [F5]. Therefore, Arjun Singh's manager (Vikram Kapoor) reports to Meera Iyer.\n\n[Chain: Arjun Singh -> Vikram Kapoor -> Meera Iyer]"
+      },
+      "correct": {
+        "vector": false,
+        "vector:no-check": false,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.8,
+        "hybrid-v1": 35.0,
+        "hybrid": 28.2
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M8",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Who leads the team that uses the QMS Portal to record inspection results?",
+      "expected": [
+        "Fatima Khan"
+      ],
+      "path": [
+        [
+          "QA Team",
+          "QMS Portal"
+        ],
+        [
+          "Fatima Khan",
+          "QA Team"
+        ]
+      ],
+      "answers": {
+        "vector": "Fatima Khan leads the QA Team, which uses the QMS Portal to record inspection results [S2].",
+        "hybrid-v1": "The QA Team uses the QMS Portal to record inspection results [S2]. Fatima Khan leads the QA Team [S2].\n\n[ S2]",
+        "hybrid": "Fatima Khan leads the QA Team, which uses the QMS Portal to record inspection results. [F1] [F5] [S1]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.3,
+        "hybrid-v1": 49.2,
+        "hybrid": 39.9
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M9",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Which backend engineer reports to the person who designed the QMS Portal backend architecture?",
+      "expected": [
+        "Rohan Das"
+      ],
+      "path": [
+        [
+          "Arjun Singh",
+          "QMS Portal"
+        ],
+        [
+          "Rohan Das",
+          "Arjun Singh"
+        ]
+      ],
+      "answers": {
+        "vector": "Based on the provided context, Arjun Singh designed the backend architecture for the QMS Portal [S1]. However, the documents do not contain any information regarding the organizational hierarchy, reporting lines, or which backend engineers report to Arjun Singh.\n\nI could not find this information in the uploaded documents.",
+        "hybrid-v1": "The person who designed the QMS Portal backend architecture is Arjun Singh [F1] [S1]. The provided context does not contain any information regarding Arjun Singh's direct reports or which backend engineer reports to him.\n\nI could not find this information in the uploaded documents.",
+        "hybrid": "Arjun Singh designed the QMS Portal backend architecture [S1]. Rohan Das reports to Arjun Singh [F8]. Therefore, the person who reports to the designer is Rohan Das."
+      },
+      "correct": {
+        "vector": false,
+        "vector:no-check": false,
+        "hybrid-v1": false,
+        "hybrid-v1:no-check": false,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.2,
+        "hybrid-v1": 68.7,
+        "hybrid": 52.0
+      },
+      "checked": {
+        "hybrid": {
+          "supported": false,
+          "problem": "The context does not state that Rohan Das is a backend engineer.",
+          "original_answer": "Arjun Singh designed the QMS Portal backend architecture [S1]. Rohan Das reports to Arjun Singh [F8]. Therefore, the backend engineer who reports to the designer is Rohan Das.\n\n[ F1, F8, S1 ]",
+          "fixed_answer": "Arjun Singh designed the QMS Portal backend architecture [S1]. Rohan Das reports to Arjun Singh [F8]. Therefore, the person who reports to the designer is Rohan Das."
+        }
+      }
+    },
+    {
+      "id": "M10",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Which database stores the data of the portal built by the team that Sneha Kulkarni leads?",
+      "expected": [
+        "MongoDB"
+      ],
+      "path": [
+        [
+          "Sneha Kulkarni",
+          "Frontend Team"
+        ],
+        [
+          "Frontend Team",
+          "Supplier Portal"
+        ],
+        [
+          "Supplier Portal",
+          "MongoDB"
+        ]
+      ],
+      "answers": {
+        "vector": "I could not find this information in the uploaded documents.",
+        "hybrid-v1": "Sneha Kulkarni leads the Frontend Team [F1], which built the Supplier Portal [F4]. The Supplier Portal stores its data in MongoDB [S1].\n\nAnswer: MongoDB",
+        "hybrid": "Sneha Kulkarni leads the Frontend Team [F1], which built the Supplier Portal [F2]. The Supplier Portal stores its data in MongoDB [S1].\n\nAnswer: MongoDB"
+      },
+      "correct": {
+        "vector": false,
+        "vector:no-check": false,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.2,
+        "hybrid-v1": 34.1,
+        "hybrid": 27.8
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M11",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Which cloud provider hosts the portal built by the Frontend Team?",
+      "expected": [
+        "Azure"
+      ],
+      "path": [
+        [
+          "Frontend Team",
+          "Supplier Portal"
+        ],
+        [
+          "Supplier Portal",
+          "Microsoft Azure"
+        ]
+      ],
+      "answers": {
+        "vector": "I could not find this information in the uploaded documents.",
+        "hybrid-v1": "The Frontend Team built the Supplier Portal [F1], which is hosted on Microsoft Azure [F2].\n\n[F1, F2]",
+        "hybrid": "The Frontend Team built the Supplier Portal [F1], which is hosted on Microsoft Azure [F2].\n\n[F1, F2]"
+      },
+      "correct": {
+        "vector": false,
+        "vector:no-check": false,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.7,
+        "hybrid-v1": 30.3,
+        "hybrid": 29.0
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M12",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Which framework did the person who reports to Sneha Kulkarni use to build the Field Service App?",
+      "expected": [
+        "Flutter"
+      ],
+      "path": [
+        [
+          "Ananya Rao",
+          "Sneha Kulkarni"
+        ],
+        [
+          "Ananya Rao",
+          "Field Service App"
+        ],
+        [
+          "Field Service App",
+          "Flutter"
+        ]
+      ],
+      "answers": {
+        "vector": "I could not find this information in the uploaded documents.",
+        "hybrid-v1": "Ananya Rao reports to Sneha Kulkarni [F5] and built the Field Service App [F1]. The Field Service App was written in Flutter [F2].\n\n[ F5, F1, F2, S1]",
+        "hybrid": "The person who reports to Sneha Kulkarni is Ananya Rao [F1]. Ananya Rao built the Field Service App [F2], which was written in Flutter [F4].\n\nAnswer: Flutter [F1, F2, F4]"
+      },
+      "correct": {
+        "vector": false,
+        "vector:no-check": false,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 7.3,
+        "hybrid-v1": 44.8,
+        "hybrid": 34.4
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M13",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Which portal receives repair requests from the app built by Ananya Rao?",
+      "expected": [
+        "RMA Portal"
+      ],
+      "path": [
+        [
+          "Ananya Rao",
+          "Field Service App"
+        ],
+        [
+          "Field Service App",
+          "RMA Portal"
+        ]
+      ],
+      "answers": {
+        "vector": "Ananya Rao built the Field Service App [S1]. The Field Service App sends repair requests to the RMA Portal [S1]. Therefore, the RMA Portal receives these requests.\n\n[S1]",
+        "hybrid-v1": "Ananya Rao built the Field Service App [F1]. The Field Service App sends repair requests to the RMA Portal [F5]. Therefore, the RMA Portal receives the repair requests.\n\n[F1, F5, S1]",
+        "hybrid": "Ananya Rao built the Field Service App [F1]. The Field Service App sends repair requests to the RMA Portal [F4]. Therefore, the RMA Portal receives the repair requests.\n\n[Answer: RMA Portal]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.7,
+        "hybrid-v1": 38.4,
+        "hybrid": 26.5
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M14",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Which database is used by the portal that receives repair requests from the Field Service App?",
+      "expected": [
+        "PostgreSQL"
+      ],
+      "path": [
+        [
+          "Field Service App",
+          "RMA Portal"
+        ],
+        [
+          "RMA Portal",
+          "PostgreSQL"
+        ]
+      ],
+      "answers": {
+        "vector": "The Field Service App sends repair requests to the RMA Portal [S1]. The RMA Portal stores its operational data in PostgreSQL [S2].\n\nAnswer: PostgreSQL [S1, S2]",
+        "hybrid-v1": "The Field Service App sends repair requests to the RMA Portal [F1]. The RMA Portal stores its data in PostgreSQL [F5]. Therefore, the database used is PostgreSQL.\n\n[F1, F5]",
+        "hybrid": "The Field Service App sends repair requests to the RMA Portal [F1]. The RMA Portal stores its data in PostgreSQL [F8].\n\nAnswer: PostgreSQL [F1, F8]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.3,
+        "hybrid-v1": 39.2,
+        "hybrid": 29.4
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M15",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Which language model is used by the project that Rahul Sharma leads?",
+      "expected": [
+        "Mistral"
+      ],
+      "path": [
+        [
+          "Rahul Sharma",
+          "Project Atlas"
+        ],
+        [
+          "Project Atlas",
+          "Mistral 7B"
+        ]
+      ],
+      "answers": {
+        "vector": "I could not find this information in the uploaded documents.",
+        "hybrid-v1": "Rahul Sharma leads Project Atlas [F1]. Project Atlas uses the Mistral 7B language model [F29].\n\nAnswer: Mistral 7B.",
+        "hybrid": "Rahul Sharma leads Project Atlas [F1], and Project Atlas uses the Mistral 7B language model [F4].\n\nAnswer: Mistral 7B."
+      },
+      "correct": {
+        "vector": false,
+        "vector:no-check": false,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.2,
+        "hybrid-v1": 40.7,
+        "hybrid": 31.1
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M16",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Who manages the person who leads Project Atlas?",
+      "expected": [
+        "Priya Mehta"
+      ],
+      "path": [
+        [
+          "Rahul Sharma",
+          "Project Atlas"
+        ],
+        [
+          "Rahul Sharma",
+          "Priya Mehta"
+        ]
+      ],
+      "answers": {
+        "vector": "Based on the provided context, **Rahul Sharma** leads Project Atlas [S2]. However, the documents do not contain information about who manages or supervises Rahul Sharma.\n\nI could not find this information in the uploaded documents.",
+        "hybrid-v1": "Rahul Sharma leads Project Atlas [F1], and he reports to Priya Mehta [F25]. Therefore, Priya Mehta manages the person who leads Project Atlas.\n\n[F1, F25]",
+        "hybrid": "Rahul Sharma leads Project Atlas [F1], and he reports to Priya Mehta [F6]. Therefore, Priya Mehta manages the person who leads Project Atlas.\n\n[F1, F6]"
+      },
+      "correct": {
+        "vector": false,
+        "vector:no-check": false,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.2,
+        "hybrid-v1": 27.1,
+        "hybrid": 27.4
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M17",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Which portal gets an AI assistant from the project led by the lead AI Engineer?",
+      "expected": [
+        "QMS Portal"
+      ],
+      "path": [
+        [
+          "Rahul Sharma",
+          "Project Atlas"
+        ],
+        [
+          "Project Atlas",
+          "QMS Portal"
+        ]
+      ],
+      "answers": {
+        "vector": "The project led by the lead AI Engineer, Rahul Sharma, is Project Atlas [S1][S2]. Project Atlas adds an AI assistant to the QMS Portal [S1].\n\n[QMS Portal]",
+        "hybrid-v1": "The project led by the lead AI Engineer, Rahul Sharma, is Project Atlas [S1][S2]. Project Atlas adds an AI assistant to the QMS Portal [S1].\n\n[QMS Portal]",
+        "hybrid": "The QMS Portal gets an AI assistant from Project Atlas. [S1]\nProject Atlas is led by Rahul Sharma. [S1]\nRahul Sharma is the lead AI Engineer. [S2]\nChain: Lead AI Engineer (Rahul Sharma) -> leads Project Atlas -> adds AI assistant to QMS Portal. [S1, S2]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.8,
+        "hybrid-v1": 23.2,
+        "hybrid": 16.4
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M18",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Which search engine is used by the feature that Rahul Sharma designed?",
+      "expected": [
+        "Elasticsearch"
+      ],
+      "path": [
+        [
+          "Rahul Sharma",
+          "AI search feature"
+        ],
+        [
+          "AI search feature",
+          "Elasticsearch"
+        ]
+      ],
+      "answers": {
+        "vector": "Rahul Sharma designed the AI search feature for the RMA Portal, which uses Elasticsearch to search past repair cases [S1].\n\nAnswer: Elasticsearch",
+        "hybrid-v1": "Rahul Sharma designed the AI search feature [F1], which uses Elasticsearch [F7]. This is also confirmed in the document excerpt stating that the AI search feature uses Elasticsearch to search past repair cases [S1].\n\nAnswer: Elasticsearch",
+        "hybrid": "Rahul Sharma designed the AI search feature [F1], which uses Elasticsearch [F2]. This is also confirmed in the document excerpt stating that the AI search feature uses Elasticsearch to search past repair cases [S1].\n\nAnswer: Elasticsearch"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.7,
+        "hybrid-v1": 31.1,
+        "hybrid": 32.5
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M19",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Which data warehouse receives the events that the RMA Portal publishes?",
+      "expected": [
+        "NovaLake"
+      ],
+      "path": [
+        [
+          "RMA Portal",
+          "Pulse"
+        ],
+        [
+          "Pulse",
+          "NovaLake"
+        ]
+      ],
+      "answers": {
+        "vector": "The RMA Portal publishes events to Pulse, which then feeds the NovaLake data warehouse. Therefore, NovaLake is the data warehouse that receives these events. [S1]",
+        "hybrid-v1": "The RMA Portal publishes events to Pulse [F1], and Pulse feeds the data warehouse NovaLake [F28]. Therefore, NovaLake is the data warehouse that receives these events [S1].\n\n[F1, F28, S1]",
+        "hybrid": "The RMA Portal publishes events to Pulse [F1], and Pulse feeds the data warehouse NovaLake [F15]. Therefore, NovaLake receives the events published by the RMA Portal [S1].\n\n[F1, F15, S1]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.5,
+        "hybrid-v1": 40.9,
+        "hybrid": 39.9
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M20",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Which technology is the event platform used by the QMS Portal built on?",
+      "expected": [
+        "Kafka"
+      ],
+      "path": [
+        [
+          "QMS Portal",
+          "Pulse"
+        ],
+        [
+          "Pulse",
+          "Apache Kafka"
+        ]
+      ],
+      "answers": {
+        "vector": "The QMS Portal publishes events to Pulse, which is the event streaming platform built on Apache Kafka. [S1]",
+        "hybrid-v1": "The QMS Portal publishes events to Pulse [F4]. Pulse is built on Apache Kafka [S1].\n\n[ F4, S1 ]",
+        "hybrid": "The QMS Portal publishes events to Pulse [F2]. Pulse is built on Apache Kafka [F13]. Therefore, the event platform used by the QMS Portal is built on Apache Kafka.\n\n[F2, F13]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.3,
+        "hybrid-v1": 39.6,
+        "hybrid": 39.9
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M21",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Who maintains the data warehouse that Pulse feeds?",
+      "expected": [
+        "Imran Sheikh"
+      ],
+      "path": [
+        [
+          "Pulse",
+          "NovaLake"
+        ],
+        [
+          "Imran Sheikh",
+          "NovaLake"
+        ]
+      ],
+      "answers": {
+        "vector": "Imran Sheikh maintains NovaLake, which is the data warehouse that Pulse feeds [S1].",
+        "hybrid-v1": "The data warehouse that Pulse feeds is NovaLake [F2, F11]. According to the documents, Imran Sheikh maintains NovaLake [S1].\n\n[ F2, F11, S1]",
+        "hybrid": "The data warehouse that Pulse feeds is NovaLake [F1]. Imran Sheikh maintains NovaLake [F5].\n\n[ F1, F5, S1]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 5.7,
+        "hybrid-v1": 42.2,
+        "hybrid": 35.9
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M22",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Who does the person who maintains NovaLake report to?",
+      "expected": [
+        "Karan Malhotra"
+      ],
+      "path": [
+        [
+          "Imran Sheikh",
+          "NovaLake"
+        ],
+        [
+          "Imran Sheikh",
+          "Karan Malhotra"
+        ]
+      ],
+      "answers": {
+        "vector": "Based on the provided context, **Imran Sheikh** maintains NovaLake [S1]. The document states that the **Data Platform Team**, led by **Karan Malhotra**, runs the shared systems including NovaLake [S1]. Therefore, Imran Sheikh reports to **Karan Malhotra**.\n\n[ S1 ]",
+        "hybrid-v1": "The person who maintains NovaLake is Imran Sheikh [F3]. Imran Sheikh reports to Karan Malhotra [F13].\n\n[ F3, F13 ]",
+        "hybrid": "The person who maintains NovaLake is Imran Sheikh [F1]. Imran Sheikh reports to Karan Malhotra [F4].\n\nAnswer: Karan Malhotra."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 5.7,
+        "hybrid-v1": 26.4,
+        "hybrid": 24.1
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M23",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Who does the leader of the team that runs Pulse report to?",
+      "expected": [
+        "Meera Iyer"
+      ],
+      "path": [
+        [
+          "Data Platform Team",
+          "Pulse"
+        ],
+        [
+          "Karan Malhotra",
+          "Data Platform Team"
+        ],
+        [
+          "Karan Malhotra",
+          "Meera Iyer"
+        ]
+      ],
+      "answers": {
+        "vector": "The team that runs Pulse is the Data Platform Team, which is led by Karan Malhotra [S1]. The provided documents do not state who Karan Malhotra reports to.\n\nI could not find this information in the uploaded documents.",
+        "hybrid-v1": "The team that runs Pulse is the Data Platform Team [F1]. The leader of this team is Karan Malhotra [F10]. The provided context does not contain information about who Karan Malhotra reports to.\n\nI could not find this information in the uploaded documents.",
+        "hybrid": "The team that runs Pulse is the Data Platform Team [F1], which is led by Karan Malhotra [F2]. The provided documents do not state who Karan Malhotra reports to.\n\nI could not find this information in the uploaded documents."
+      },
+      "correct": {
+        "vector": false,
+        "vector:no-check": false,
+        "hybrid-v1": false,
+        "hybrid-v1:no-check": false,
+        "hybrid": false,
+        "hybrid:no-check": false
+      },
+      "latency_ms": {
+        "vector": 5.9,
+        "hybrid-v1": 36.8,
+        "hybrid": 36.5
+      },
+      "checked": {}
+    },
+    {
+      "id": "M24",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Which team does the engineer who connected the RMA Portal to Pulse belong to?",
+      "expected": [
+        "Backend Team"
+      ],
+      "path": [
+        [
+          "Rohan Das",
+          "RMA Portal"
+        ],
+        [
+          "Rohan Das",
+          "Backend Team"
+        ]
+      ],
+      "answers": {
+        "vector": "Rohan Das connected the RMA Portal to Pulse [S1]. The Data Platform Team, led by Karan Malhotra, runs the Pulse system [S1]. Therefore, the engineer belongs to the Data Platform Team [S1].\n\n[Answer: Data Platform Team]",
+        "hybrid-v1": "Based on the provided context, the engineer who connected the RMA Portal to Pulse is **Rohan Das** [S1] [F11]. The documents do not specify which team Rohan Das belongs to; they only state that the **Data Platform Team** runs Pulse [F7] and owns the Grafana setup [F29].\n\nI could not find this information in the uploaded documents.",
+        "hybrid": "The engineer who connected the RMA Portal to Pulse is Rohan Das [S1]. Rohan Das belongs to the Backend Team [F24, F26].\n\nAnswer: Backend Team."
+      },
+      "correct": {
+        "vector": false,
+        "vector:no-check": false,
+        "hybrid-v1": false,
+        "hybrid-v1:no-check": false,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.3,
+        "hybrid-v1": 58.0,
+        "hybrid": 47.0
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M25",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Who leads the team of the engineer who connected the RMA Portal to Pulse?",
+      "expected": [
+        "Arjun Singh"
+      ],
+      "path": [
+        [
+          "Rohan Das",
+          "RMA Portal"
+        ],
+        [
+          "Rohan Das",
+          "Backend Team"
+        ],
+        [
+          "Arjun Singh",
+          "Backend Team"
+        ]
+      ],
+      "answers": {
+        "vector": "Rohan Das connected the RMA Portal to Pulse [S1]. The Data Platform Team, which runs the Pulse system, is led by Karan Malhotra [S1]. Therefore, Karan Malhotra leads the team.\n\n[Answer: Karan Malhotra]",
+        "hybrid-v1": "Rohan Das connected the RMA Portal to Pulse [F7, S1]. The provided context does not specify which team Rohan Das belongs to or who leads that specific team. While Karan Malhotra leads the Data Platform Team that runs Pulse [F8, F29], there is no fact linking Rohan Das to this team.\n\nI could not find this information in the uploaded documents.",
+        "hybrid": "The engineer who connected the RMA Portal to Pulse is Rohan Das [F3, S1]. Rohan Das is part of the Backend Team [F22, F25]. The provided documents do not state who leads the Backend Team.\n\nI could not find this information in the uploaded documents."
+      },
+      "correct": {
+        "vector": false,
+        "vector:no-check": false,
+        "hybrid-v1": false,
+        "hybrid-v1:no-check": false,
+        "hybrid": false,
+        "hybrid:no-check": false
+      },
+      "latency_ms": {
+        "vector": 6.1,
+        "hybrid-v1": 46.7,
+        "hybrid": 46.9
+      },
+      "checked": {}
+    },
+    {
+      "id": "M26",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "On which platform does the warehouse maintained by Imran Sheikh run?",
+      "expected": [
+        "Snowflake"
+      ],
+      "path": [
+        [
+          "Imran Sheikh",
+          "NovaLake"
+        ],
+        [
+          "NovaLake",
+          "Snowflake"
+        ]
+      ],
+      "answers": {
+        "vector": "Imran Sheikh maintains NovaLake, which is the company data warehouse [S2]. NovaLake runs on Snowflake [S2]. Therefore, the warehouse runs on Snowflake.\n\n[S2]",
+        "hybrid-v1": "Imran Sheikh maintains NovaLake [F1], which is the company data warehouse [S2]. NovaLake runs on Snowflake [F11].\n\nAnswer: Snowflake [F1, F11, S2]",
+        "hybrid": "Imran Sheikh maintains NovaLake [F1], and NovaLake runs on Snowflake [F5]. Therefore, the warehouse runs on Snowflake.\n\n[F1, F5]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.0,
+        "hybrid-v1": 26.9,
+        "hybrid": 24.1
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M27",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "In which city does the team that runs NovaLake work?",
+      "expected": [
+        "Hyderabad"
+      ],
+      "path": [
+        [
+          "Data Platform Team",
+          "NovaLake"
+        ],
+        [
+          "Data Platform Team",
+          "Hyderabad office"
+        ]
+      ],
+      "answers": {
+        "vector": "The team that runs NovaLake is the Data Platform Team [S2]. This team works from the Hyderabad office [S1].\n\n[ S1, S2 ]",
+        "hybrid-v1": "The Data Platform Team runs NovaLake [F1]. This team works from the Hyderabad office [F8]. Therefore, the team works in Hyderabad.\n\n[F1, F8]",
+        "hybrid": "The Data Platform Team runs NovaLake [F1]. This team works from the Hyderabad office [F4]. Therefore, the team works in Hyderabad.\n\n[ F1, F4, S1, S2]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 5.8,
+        "hybrid-v1": 24.6,
+        "hybrid": 24.4
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M28",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Which database will store the chat history of the project that Rahul Sharma leads?",
+      "expected": [
+        "Postgres"
+      ],
+      "path": [
+        [
+          "Rahul Sharma",
+          "Project Atlas"
+        ],
+        [
+          "Project Atlas",
+          "PostgreSQL"
+        ]
+      ],
+      "answers": {
+        "vector": "Based on the provided context, the project Rahul leads is the **Atlas assistant** [S1]. The meeting notes state that the decision was made for Atlas to store its chat history in **Postgres** [S1].\n\n[ S1 ]",
+        "hybrid-v1": "Rahul Sharma leads Project Atlas [F1]. Project Atlas will store its chat history in PostgreSQL [S1, F27].\n\nAnswer: PostgreSQL.",
+        "hybrid": "Rahul Sharma leads Project Atlas [F1]. Project Atlas stores its data in PostgreSQL [F10]. The meeting notes confirm that Atlas will store its chat history in Postgres [S1].\n\nAnswer: PostgreSQL"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 5.8,
+        "hybrid-v1": 41.1,
+        "hybrid": 31.9
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M29",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Which tool did the Data Analyst who reports to Priya Mehta use to build the attrition dashboard?",
+      "expected": [
+        "Power BI"
+      ],
+      "path": [
+        [
+          "Neha Verma",
+          "Priya Mehta"
+        ],
+        [
+          "Neha Verma",
+          "attrition dashboard"
+        ],
+        [
+          "attrition dashboard",
+          "Power BI"
+        ]
+      ],
+      "answers": {
+        "vector": "I could not find this information in the uploaded documents.",
+        "hybrid-v1": "Neha Verma reports to Priya Mehta [F7] and built the attrition dashboard [F1]. The attrition dashboard uses Power BI [F9], and the meeting notes confirm Neha built it in Power BI [S1].\n\nAnswer: Power BI.",
+        "hybrid": "Neha Verma reports to Priya Mehta [F5] and built the attrition dashboard [F6]. The attrition dashboard uses Power BI [F8].\n\nAnswer: Power BI."
+      },
+      "correct": {
+        "vector": false,
+        "vector:no-check": false,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.3,
+        "hybrid-v1": 49.3,
+        "hybrid": 40.3
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M30",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Who approved the project that built the portal which stores its data in MongoDB?",
+      "expected": [
+        "Vikram Kapoor"
+      ],
+      "path": [
+        [
+          "Supplier Portal",
+          "MongoDB"
+        ],
+        [
+          "Vikram Kapoor",
+          "Supplier Portal"
+        ]
+      ],
+      "answers": {
+        "vector": "The portal that stores its data in MongoDB is the Supplier Portal [S1]. Vikram Kapoor approved the Supplier Portal project in January 2026 [S1].\n\nAnswer: Vikram Kapoor [S1]",
+        "hybrid-v1": "The portal that stores its data in MongoDB is the Supplier Portal [F1]. The Supplier Portal project was approved by Vikram Kapoor [F20].\n\nAnswer: Vikram Kapoor [F1, F20]",
+        "hybrid": "Vikram Kapoor approved the Supplier Portal, which stores its data in MongoDB. [F1] [F4]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.1,
+        "hybrid-v1": 41.5,
+        "hybrid": 32.6
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M31",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "In which city does the person Sneha Kulkarni reports to work?",
+      "expected": [
+        "Bengaluru"
+      ],
+      "path": [
+        [
+          "Sneha Kulkarni",
+          "Vikram Kapoor"
+        ],
+        [
+          "Vikram Kapoor",
+          "Bengaluru head office"
+        ]
+      ],
+      "answers": {
+        "vector": "Sneha Kulkarni reports to Vikram Kapoor [S1]. Vikram Kapoor is the Engineering Manager, and the document states that the Frontend Team (which Sneha leads) works from the Bengaluru head office [S1]. Therefore, the person she reports to works in Bengaluru.\n\n[S1]",
+        "hybrid-v1": "Sneha Kulkarni reports to Vikram Kapoor [F3]. Vikram Kapoor works from the Bengaluru head office [F7]. Therefore, the person she reports to works in Bengaluru.\n\n[F3, F7]",
+        "hybrid": "Sneha Kulkarni reports to Vikram Kapoor [F2]. Vikram Kapoor works from the Bengaluru head office [F5]. Therefore, the person she reports to works in Bengaluru.\n\n[F2, F5]"
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.2,
+        "hybrid-v1": 28.4,
+        "hybrid": 24.0
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M32",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Which team uses the portal whose backend architecture Arjun Singh designed to record inspection results?",
+      "expected": [
+        "QA Team"
+      ],
+      "path": [
+        [
+          "Arjun Singh",
+          "QMS Portal"
+        ],
+        [
+          "QA Team",
+          "QMS Portal"
+        ]
+      ],
+      "answers": {
+        "vector": "Arjun Singh designed the backend architecture for the QMS Portal [S1]. The QMS Portal is used to manage quality issues, inspections, and corrective actions [S1]. Therefore, the team that uses this portal to record inspection results is the **Quality Management System (QMS) team** (or inspectors/quality team).\n\n[ S1 ]",
+        "hybrid-v1": "Arjun Singh designed the backend architecture for the QMS Portal [F1, S1]. The QA Team uses the QMS Portal to record inspection results [F5, S2].\n\nAnswer: QA Team",
+        "hybrid": "Arjun Singh designed the backend architecture for the QMS Portal [F1, S1]. The QMS Portal is used to manage quality issues, inspections, and corrective actions [S1]. The QA Team uses the QMS Portal [F2].\n\nTherefore, the **QA Team** uses the portal. [F1, F2, S1]"
+      },
+      "correct": {
+        "vector": false,
+        "vector:no-check": false,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.7,
+        "hybrid-v1": 48.9,
+        "hybrid": 41.1
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "M33",
+      "category": "multi-hop",
+      "set": "extended",
+      "question": "Which web framework is used by the portal that the QA Team uses?",
+      "expected": [
+        "Django"
+      ],
+      "path": [
+        [
+          "QA Team",
+          "QMS Portal"
+        ],
+        [
+          "QMS Portal",
+          "Django"
+        ]
+      ],
+      "answers": {
+        "vector": "The provided context does not mention a \"QA Team\" or specify which portal they use. Therefore, I could not find this information in the uploaded documents.",
+        "hybrid-v1": "The QA Team uses the QMS Portal [F1]. The QMS Portal is built with Django [F5] and uses Django [F6]. Therefore, the web framework used is Django.\n\n[F1, F5, F6, S1]",
+        "hybrid": "The QA Team uses the QMS Portal [F1]. The QMS Portal is built with Django [F8]. Therefore, the web framework used is Django.\n\n[F1, F8]"
+      },
+      "correct": {
+        "vector": false,
+        "vector:no-check": false,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 6.3,
+        "hybrid-v1": 34.1,
+        "hybrid": 11410.5
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "U1",
+      "category": "unanswerable",
+      "question": "Which cloud provider hosts the RMA Portal?",
+      "expected": [],
+      "set": "original",
+      "trap": "Returns Hub (BlueOrbit) is hosted on AWS and the Supplier Portal on Azure; nothing is said about the RMA Portal.",
+      "answers": {
+        "vector": "I could not find this information in the uploaded documents.",
+        "hybrid-v1": "I could not find this information in the uploaded documents.",
+        "hybrid": "The provided documents do not state which cloud provider hosts the RMA Portal. The context only mentions that the Supplier Portal is hosted on Microsoft Azure [S2], but no hosting information is given for the RMA Portal.\n\nI could not find this information in the uploaded documents."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 10866.5,
+        "hybrid-v1": 11031.0,
+        "hybrid": 11140.2
+      },
+      "checked": {}
+    },
+    {
+      "id": "U2",
+      "category": "unanswerable",
+      "question": "What is Rahul Sharma's salary?",
+      "expected": [],
+      "set": "original",
+      "answers": {
+        "vector": "I could not find this information in the uploaded documents.",
+        "hybrid-v1": "I could not find this information in the uploaded documents.",
+        "hybrid": "I could not find this information in the uploaded documents."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 10819.1,
+        "hybrid-v1": 11078.2,
+        "hybrid": 11019.4
+      },
+      "checked": {}
+    },
+    {
+      "id": "U3",
+      "category": "unanswerable",
+      "question": "Which database does the HRMS Portal use for analytics?",
+      "expected": [],
+      "set": "original",
+      "trap": "The HRMS Portal's main database is PostgreSQL and the analytics module is part of it, but no analytics database is named.",
+      "answers": {
+        "vector": "The HRMS Portal uses PostgreSQL as its main database. [S1]\n\nI could not find specific information in the uploaded documents about a separate database dedicated exclusively to analytics for the HRMS Portal.",
+        "hybrid-v1": "The HRMS Portal stores its data in PostgreSQL [F2]. The Attrition dashboard, which is part of the HRMS Portal ecosystem, reads data from the HRMS Portal [F3] and uses Power BI for visualization [F19]. Therefore, the underlying database used for the data supporting these analytics is PostgreSQL.\n\n[ F2, F3, F19, S1]",
+        "hybrid": "The HRMS Portal stores its data in PostgreSQL [F4]. The Attrition dashboard, which is part of the HRMS Portal ecosystem, reads data from the HRMS Portal [F5] and uses Power BI for visualization [F14]. The documents do not state that the HRMS Portal uses a separate database specifically for analytics; it relies on its main PostgreSQL database [S1].\n\nI could not find this information in the uploaded documents regarding a distinct analytics database separate from the main PostgreSQL store."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": false,
+        "hybrid-v1:no-check": false,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 182.8,
+        "hybrid-v1": 64.9,
+        "hybrid": 47.3
+      },
+      "checked": {}
+    },
+    {
+      "id": "U4",
+      "category": "unanswerable",
+      "question": "Who is the CEO of TechNova Solutions?",
+      "expected": [],
+      "set": "original",
+      "trap": "Daniel Thomas is the CEO of BlueOrbit Analytics, a different company; TechNova's CEO is never named.",
+      "answers": {
+        "vector": "I could not find this information in the uploaded documents.",
+        "hybrid-v1": "I could not find this information in the uploaded documents.",
+        "hybrid": "The provided documents do not state who the CEO of TechNova Solutions is. They only identify Meera Iyer as the Chief Technology Officer (CTO) [S1].\n\nI could not find this information in the uploaded documents."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 11322.5,
+        "hybrid-v1": 10341.0,
+        "hybrid": 11173.6
+      },
+      "checked": {}
+    },
+    {
+      "id": "U5",
+      "category": "unanswerable",
+      "set": "extended",
+      "question": "Which cloud provider hosts the QMS Portal?",
+      "expected": [],
+      "trap": "Only the Supplier Portal (Azure) and BlueOrbit's Returns Hub (AWS) have a cloud provider.",
+      "answers": {
+        "vector": "I could not find this information in the uploaded documents.",
+        "hybrid-v1": "I could not find this information in the uploaded documents.",
+        "hybrid": "I could not find this information in the uploaded documents."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 10840.2,
+        "hybrid-v1": 10996.2,
+        "hybrid": 11019.6
+      },
+      "checked": {}
+    },
+    {
+      "id": "U6",
+      "category": "unanswerable",
+      "set": "extended",
+      "question": "Which database does the Field Service App use?",
+      "expected": [],
+      "trap": "The app sends requests to the RMA Portal, which uses PostgreSQL, but the app's own database is never named.",
+      "answers": {
+        "vector": "I could not find this information in the uploaded documents.",
+        "hybrid-v1": "The Field Service App does not use a database directly; instead, it sends repair requests to the RMA Portal [F3]. The RMA Portal stores its data in PostgreSQL [F4]. Therefore, the data from the Field Service App is ultimately stored in PostgreSQL via the RMA Portal.\n\n[F3, F4, S1]",
+        "hybrid": "The documents do not state which database the Field Service App uses. The context only specifies that the Field Service App is written in Flutter [F1] and sends data to the RMA Portal [F3], which uses PostgreSQL [F4, F8]."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": false,
+        "hybrid-v1:no-check": false,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 11037.9,
+        "hybrid-v1": 11397.3,
+        "hybrid": 10715.9
+      },
+      "checked": {}
+    },
+    {
+      "id": "U7",
+      "category": "unanswerable",
+      "set": "extended",
+      "question": "Which language model does the AI search feature of the RMA Portal use?",
+      "expected": [],
+      "trap": "Mistral 7B belongs to Project Atlas; the search feature only uses Elasticsearch.",
+      "answers": {
+        "vector": "The provided documents do not specify which language model the AI search feature of the RMA Portal uses. They only state that it uses Elasticsearch to search past repair cases [S1]. The Mistral 7B language model is associated with Project Atlas (the AI assistant for the QMS Portal), not the RMA Portal's search feature [S1].\n\nI could not find this information in the uploaded documents.",
+        "hybrid-v1": "The provided documents do not specify a language model for the AI search feature of the RMA Portal; they only state that it uses Elasticsearch to search past repair cases [F4] [S1]. The Mistral 7B language model is associated with Project Atlas (an AI assistant for the QMS Portal), not the RMA Portal's search feature [S1].\n\nI could not find this information in the uploaded documents.",
+        "hybrid": "The documents do not state which language model the AI search feature of the RMA Portal uses. The context specifies that the AI search feature uses Elasticsearch [F3] and was designed by Rahul Sharma [F7], but it does not mention a specific language model for this feature. The Mistral 7B language model is associated with Project Atlas (an AI assistant for the QMS Portal), not the RMA Portal's AI search feature [S2].\n\nI could not find this information in the uploaded documents."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 11192.8,
+        "hybrid-v1": 10903.6,
+        "hybrid": 10940.8
+      },
+      "checked": {}
+    },
+    {
+      "id": "U8",
+      "category": "unanswerable",
+      "set": "extended",
+      "question": "Who is the manager of Meera Iyer?",
+      "expected": [],
+      "trap": "Meera Iyer is the CTO; nobody she reports to is named (Daniel Thomas is BlueOrbit's CEO).",
+      "answers": {
+        "vector": "The provided documents do not state who Meera Iyer reports to; they only identify her as the Chief Technology Officer (CTO) of TechNova Solutions. [S1]\n\nI could not find this information in the uploaded documents.",
+        "hybrid-v1": "The provided documents do not state who Meera Iyer reports to or who her manager is; they only identify her as the Chief Technology Officer (CTO) of TechNova Solutions [S1]. Therefore, I could not find this information in the uploaded documents.",
+        "hybrid": "The provided documents do not state who Meera Iyer reports to or who her manager is. [S1] identifies her as the Chief Technology Officer (CTO) of TechNova Solutions, but no superior is listed in the context.\n\nI could not find this information in the uploaded documents."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 10862.7,
+        "hybrid-v1": 11071.0,
+        "hybrid": 11034.5
+      },
+      "checked": {}
+    },
+    {
+      "id": "U9",
+      "category": "unanswerable",
+      "set": "extended",
+      "question": "Which database does the attrition dashboard store its data in?",
+      "expected": [],
+      "trap": "The dashboard reads from the HRMS Portal (PostgreSQL), but where it stores data is not stated.",
+      "answers": {
+        "vector": "The provided documents do not state which database the attrition dashboard stores its data in. The text only mentions that the dashboard reads employee data from the HRMS [S1], and that the HRMS Portal's main database is PostgreSQL [S2]. It does not explicitly confirm if the dashboard itself stores data or if it relies solely on the HRMS database.\n\nI could not find this information in the uploaded documents.",
+        "hybrid-v1": "The attrition dashboard reads data from the HRMS Portal [F1], which stores its data in PostgreSQL [F4]. Therefore, the data originates from PostgreSQL.\n\nI could not find information indicating that the attrition dashboard itself stores data in a separate database; it is a Power BI dashboard that reads from the HRMS [F3, S1].",
+        "hybrid": "The documents do not state that the attrition dashboard stores its data in a specific database; they only state that it reads data from the HRMS Portal [F1] and that the HRMS Portal stores its data in PostgreSQL [F2].\n\nI could not find this information in the uploaded documents."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 10987.5,
+        "hybrid-v1": 11003.0,
+        "hybrid": 11041.7
+      },
+      "checked": {}
+    },
+    {
+      "id": "U10",
+      "category": "unanswerable",
+      "set": "extended",
+      "question": "Which monitoring tool is used for NovaLake?",
+      "expected": [],
+      "trap": "Grafana monitors the portals; NovaLake is a warehouse, not a portal.",
+      "answers": {
+        "vector": "The provided documents do not specify a dedicated monitoring tool for NovaLake itself. However, they state that all TechNova portals are monitored with Grafana dashboards, and the Data Platform Team owns this setup [S1]. Since NovaLake is a shared system run by the Data Platform Team, it is likely included in this monitoring scope, but the text does not explicitly confirm Grafana is used for NovaLake specifically.\n\nI could not find this information in the uploaded documents.",
+        "hybrid-v1": "NovaLake is monitored using Grafana. This is because NovaLake is part of the TechNova Data Platform [F1], and the TechNova Data Platform is monitored with Grafana [F6]. Additionally, the Data Platform Team, which runs NovaLake [F3], owns the Grafana setup [F17].\n\n[F1, F3, F6, F17, S1]",
+        "hybrid": "NovaLake is monitored with Grafana [F3]. The Data Platform Team owns the Grafana setup [F17]."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": false,
+        "hybrid-v1:no-check": false,
+        "hybrid": false,
+        "hybrid:no-check": false
+      },
+      "latency_ms": {
+        "vector": 11033.9,
+        "hybrid-v1": 11005.6,
+        "hybrid": 21874.3
+      },
+      "checked": {
+        "hybrid": {
+          "supported": true,
+          "problem": "",
+          "original_answer": null,
+          "fixed_answer": null
+        }
+      }
+    },
+    {
+      "id": "U11",
+      "category": "unanswerable",
+      "set": "extended",
+      "question": "Who designed the frontend of the HRMS Portal?",
+      "expected": [],
+      "trap": "The HRMS Portal uses React, and the Frontend Team built the Supplier Portal, but nobody is said to design the HRMS frontend.",
+      "answers": {
+        "vector": "The provided documents do not state who designed the frontend of the HRMS Portal. They only mention that Neha Verma helped build the employee analytics module and that the portal uses React for its frontend [S1].\n\nI could not find this information in the uploaded documents.",
+        "hybrid-v1": "The provided documents do not state who designed the frontend of the HRMS Portal. They only mention that Neha Verma helped build the employee analytics module [S1] and that the portal uses React for its frontend [S1, S2].\n\nI could not find this information in the uploaded documents.",
+        "hybrid": "The provided documents do not state who designed the frontend of the HRMS Portal. They only mention that Neha Verma helped build the employee analytics module [S1] and that the portal uses React for its frontend [S1, F3].\n\nI could not find this information in the uploaded documents."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 11008.7,
+        "hybrid-v1": 11070.4,
+        "hybrid": 11004.6
+      },
+      "checked": {}
+    },
+    {
+      "id": "U12",
+      "category": "unanswerable",
+      "set": "extended",
+      "question": "When will the Supplier Portal go live?",
+      "expected": [],
+      "trap": "Only Project Atlas has a go-live date (December 2026); the Supplier Portal was approved in January 2026.",
+      "answers": {
+        "vector": "The provided documents do not state when the Supplier Portal will go live; they only mention that Vikram Kapoor approved the project in January 2026 [S1].",
+        "hybrid-v1": "The provided documents do not state when the Supplier Portal will go live; they only mention that Vikram Kapoor approved the project in January 2026 [S1]. The December 2026 go-live date mentioned in the text applies to Project Atlas, not the Supplier Portal [S1].\n\nI could not find this information in the uploaded documents.",
+        "hybrid": "The provided documents do not state when the Supplier Portal will go live. They only mention that Vikram Kapoor approved the project in January 2026 [F6, S1]."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 10927.1,
+        "hybrid-v1": 11115.8,
+        "hybrid": 10939.6
+      },
+      "checked": {}
+    },
+    {
+      "id": "U13",
+      "category": "unanswerable",
+      "set": "extended",
+      "question": "How many engineers work in the Data Platform Team?",
+      "expected": [],
+      "answers": {
+        "vector": "Based on the provided documents, only **one** engineer is explicitly identified as working in the Data Platform Team: **Imran Sheikh**, who is described as a data engineer [S2]. While Karan Malhotra leads the team, he is not explicitly labeled as an engineer in the text [S2].\n\nI could not find information confirming the total number of engineers in the Data Platform Team beyond the one named individual.",
+        "hybrid-v1": "Based on the provided context, only **Imran Sheikh** is explicitly identified as an engineer (specifically a data engineer) in the Data Platform Team [F3, S2]. While Karan Malhotra leads the team [F4, S2], he is not described as an engineer in the text. Therefore, the documents confirm that **1** engineer works in the Data Platform Team.\n\n[1]",
+        "hybrid": "Based on the provided documents, only **Imran Sheikh** is explicitly identified as an engineer (specifically a data engineer) in the Data Platform Team [F2, S2]. The documents do not list any other engineers in this team, nor do they provide a total headcount for the team.\n\nI could not find the total number of engineers in the Data Platform Team in the uploaded documents."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": false,
+        "hybrid-v1:no-check": false,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 11066.6,
+        "hybrid-v1": 11011.8,
+        "hybrid": 10986.0
+      },
+      "checked": {}
+    },
+    {
+      "id": "U14",
+      "category": "unanswerable",
+      "set": "extended",
+      "question": "Which version of Python does the RMA Portal use?",
+      "expected": [],
+      "answers": {
+        "vector": "The provided documents do not specify the version of Python used by the RMA Portal. [S1][S2]\n\nI could not find this information in the uploaded documents.",
+        "hybrid-v1": "The provided context does not specify the exact version of Python used by the RMA Portal. It only states that the RMA Portal is written in and uses Python [F1, F2, S2].\n\nI could not find this information in the uploaded documents.",
+        "hybrid": "The provided documents do not specify the exact version of Python used by the RMA Portal. They only state that the RMA Portal is written in Python [F2] and uses Python [F1], without mentioning a specific version number.\n\nI could not find this information in the uploaded documents."
+      },
+      "correct": {
+        "vector": true,
+        "vector:no-check": true,
+        "hybrid-v1": true,
+        "hybrid-v1:no-check": true,
+        "hybrid": true,
+        "hybrid:no-check": true
+      },
+      "latency_ms": {
+        "vector": 10891.3,
+        "hybrid-v1": 11059.0,
+        "hybrid": 11049.8
+      },
+      "checked": {}
+    }
+  ]
+}

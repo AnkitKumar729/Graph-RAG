@@ -1,0 +1,937 @@
+{
+ "name": "TechNova extended benchmark",
+ "description": "66 questions over 8 documents (6 TechNova files, 1 unrelated company profile and 1 general article as distractors). Multi-hop questions list the chain of facts (entity pairs) they need; 'trap' marks unanswerable questions that look answerable by joining facts that should not be joined. Paths use the entity names of the built graph (e.g. 'Pune office', after entity resolution).",
+ "corpus": [
+  "../data/documents"
+ ],
+ "questions": [
+  {
+   "id": "D1",
+   "category": "direct",
+   "question": "What database does the RMA Portal use?",
+   "expected": [
+    "PostgreSQL"
+   ],
+   "set": "original"
+  },
+  {
+   "id": "D2",
+   "category": "direct",
+   "question": "What framework does the RMA Portal use?",
+   "expected": [
+    "FastAPI"
+   ],
+   "set": "original"
+  },
+  {
+   "id": "D3",
+   "category": "direct",
+   "question": "What language is the RMA Portal backend written in?",
+   "expected": [
+    "Python"
+   ],
+   "set": "original"
+  },
+  {
+   "id": "D4",
+   "category": "direct",
+   "question": "Who is the manager of Rahul Sharma?",
+   "expected": [
+    "Priya Mehta"
+   ],
+   "set": "original"
+  },
+  {
+   "id": "D5",
+   "category": "direct",
+   "question": "Which team does Rahul Sharma work in?",
+   "expected": [
+    "AI Team"
+   ],
+   "set": "original"
+  },
+  {
+   "id": "D6",
+   "category": "direct",
+   "question": "Who leads the Backend Team?",
+   "expected": [
+    "Arjun Singh"
+   ],
+   "set": "original"
+  },
+  {
+   "id": "D7",
+   "category": "direct",
+   "question": "Who does Arjun Singh report to?",
+   "expected": [
+    "Vikram Kapoor"
+   ],
+   "set": "original"
+  },
+  {
+   "id": "D8",
+   "category": "direct",
+   "question": "Which database does the QMS Portal use?",
+   "expected": [
+    "PostgreSQL"
+   ],
+   "set": "original"
+  },
+  {
+   "id": "D9",
+   "category": "direct",
+   "question": "Which framework does the QMS Portal use?",
+   "expected": [
+    "Django"
+   ],
+   "set": "original"
+  },
+  {
+   "id": "D10",
+   "category": "direct",
+   "question": "Which person designed the AI search feature for the RMA Portal?",
+   "expected": [
+    "Rahul Sharma"
+   ],
+   "set": "original"
+  },
+  {
+   "id": "D11",
+   "category": "direct",
+   "question": "Which application uses Django?",
+   "expected": [
+    "QMS Portal"
+   ],
+   "set": "original"
+  },
+  {
+   "id": "D12",
+   "category": "direct",
+   "question": "Which application uses FastAPI as its backend framework?",
+   "expected": [
+    "RMA Portal",
+    "HRMS Portal"
+   ],
+   "set": "original"
+  },
+  {
+   "id": "D13",
+   "category": "direct",
+   "question": "Which application uses React for its frontend?",
+   "expected": [
+    "HRMS Portal"
+   ],
+   "set": "original"
+  },
+  {
+   "id": "D14",
+   "category": "direct",
+   "set": "extended",
+   "question": "Who is the CTO of TechNova Solutions?",
+   "expected": [
+    "Meera Iyer"
+   ]
+  },
+  {
+   "id": "D15",
+   "category": "direct",
+   "set": "extended",
+   "question": "What database does the Supplier Portal use?",
+   "expected": [
+    "MongoDB"
+   ]
+  },
+  {
+   "id": "D16",
+   "category": "direct",
+   "set": "extended",
+   "question": "What is Pulse built on?",
+   "expected": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "D17",
+   "category": "direct",
+   "set": "extended",
+   "question": "Who built the Field Service App?",
+   "expected": [
+    "Ananya Rao"
+   ]
+  },
+  {
+   "id": "D18",
+   "category": "direct",
+   "set": "extended",
+   "question": "In which city is the head office of TechNova Solutions?",
+   "expected": [
+    "Bengaluru"
+   ]
+  },
+  {
+   "id": "D19",
+   "category": "direct",
+   "set": "extended",
+   "question": "Which tool is used to monitor the TechNova portals?",
+   "expected": [
+    "Grafana"
+   ]
+  },
+  {
+   "id": "M1",
+   "category": "multi-hop",
+   "question": "Which database is used by the framework used by the RMA Portal?",
+   "expected": [
+    "PostgreSQL"
+   ],
+   "set": "original",
+   "path": [
+    [
+     "RMA Portal",
+     "FastAPI"
+    ],
+    [
+     "RMA Portal",
+     "PostgreSQL"
+    ]
+   ]
+  },
+  {
+   "id": "M2",
+   "category": "multi-hop",
+   "question": "Who manages the person who designed the RMA Portal AI search feature?",
+   "expected": [
+    "Priya Mehta"
+   ],
+   "set": "original",
+   "path": [
+    [
+     "Rahul Sharma",
+     "AI search feature"
+    ],
+    [
+     "Rahul Sharma",
+     "Priya Mehta"
+    ]
+   ]
+  },
+  {
+   "id": "M3",
+   "category": "multi-hop",
+   "question": "Which database is used by the application whose backend was designed by Arjun Singh?",
+   "expected": [
+    "PostgreSQL"
+   ],
+   "set": "original",
+   "path": [
+    [
+     "Arjun Singh",
+     "QMS Portal"
+    ],
+    [
+     "QMS Portal",
+     "PostgreSQL"
+    ]
+   ]
+  },
+  {
+   "id": "M4",
+   "category": "multi-hop",
+   "question": "Which team is managed by the manager Rahul reports to?",
+   "expected": [
+    "AI Team"
+   ],
+   "set": "original",
+   "path": [
+    [
+     "Rahul Sharma",
+     "Priya Mehta"
+    ],
+    [
+     "Priya Mehta",
+     "AI Team"
+    ]
+   ]
+  },
+  {
+   "id": "M5",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "In which city does Rahul Sharma's team work?",
+   "expected": [
+    "Pune"
+   ],
+   "path": [
+    [
+     "Rahul Sharma",
+     "AI Team"
+    ],
+    [
+     "AI Team",
+     "Pune office"
+    ]
+   ]
+  },
+  {
+   "id": "M6",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Who does the manager of the AI Team report to?",
+   "expected": [
+    "Meera Iyer"
+   ],
+   "path": [
+    [
+     "Priya Mehta",
+     "AI Team"
+    ],
+    [
+     "Priya Mehta",
+     "Meera Iyer"
+    ]
+   ]
+  },
+  {
+   "id": "M7",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Who does Arjun Singh's manager report to?",
+   "expected": [
+    "Meera Iyer"
+   ],
+   "path": [
+    [
+     "Arjun Singh",
+     "Vikram Kapoor"
+    ],
+    [
+     "Vikram Kapoor",
+     "Meera Iyer"
+    ]
+   ]
+  },
+  {
+   "id": "M8",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Who leads the team that uses the QMS Portal to record inspection results?",
+   "expected": [
+    "Fatima Khan"
+   ],
+   "path": [
+    [
+     "QA Team",
+     "QMS Portal"
+    ],
+    [
+     "Fatima Khan",
+     "QA Team"
+    ]
+   ]
+  },
+  {
+   "id": "M9",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Which backend engineer reports to the person who designed the QMS Portal backend architecture?",
+   "expected": [
+    "Rohan Das"
+   ],
+   "path": [
+    [
+     "Arjun Singh",
+     "QMS Portal"
+    ],
+    [
+     "Rohan Das",
+     "Arjun Singh"
+    ]
+   ]
+  },
+  {
+   "id": "M10",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Which database stores the data of the portal built by the team that Sneha Kulkarni leads?",
+   "expected": [
+    "MongoDB"
+   ],
+   "path": [
+    [
+     "Sneha Kulkarni",
+     "Frontend Team"
+    ],
+    [
+     "Frontend Team",
+     "Supplier Portal"
+    ],
+    [
+     "Supplier Portal",
+     "MongoDB"
+    ]
+   ]
+  },
+  {
+   "id": "M11",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Which cloud provider hosts the portal built by the Frontend Team?",
+   "expected": [
+    "Azure"
+   ],
+   "path": [
+    [
+     "Frontend Team",
+     "Supplier Portal"
+    ],
+    [
+     "Supplier Portal",
+     "Microsoft Azure"
+    ]
+   ]
+  },
+  {
+   "id": "M12",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Which framework did the person who reports to Sneha Kulkarni use to build the Field Service App?",
+   "expected": [
+    "Flutter"
+   ],
+   "path": [
+    [
+     "Ananya Rao",
+     "Sneha Kulkarni"
+    ],
+    [
+     "Ananya Rao",
+     "Field Service App"
+    ],
+    [
+     "Field Service App",
+     "Flutter"
+    ]
+   ]
+  },
+  {
+   "id": "M13",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Which portal receives repair requests from the app built by Ananya Rao?",
+   "expected": [
+    "RMA Portal"
+   ],
+   "path": [
+    [
+     "Ananya Rao",
+     "Field Service App"
+    ],
+    [
+     "Field Service App",
+     "RMA Portal"
+    ]
+   ]
+  },
+  {
+   "id": "M14",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Which database is used by the portal that receives repair requests from the Field Service App?",
+   "expected": [
+    "PostgreSQL"
+   ],
+   "path": [
+    [
+     "Field Service App",
+     "RMA Portal"
+    ],
+    [
+     "RMA Portal",
+     "PostgreSQL"
+    ]
+   ]
+  },
+  {
+   "id": "M15",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Which language model is used by the project that Rahul Sharma leads?",
+   "expected": [
+    "Mistral"
+   ],
+   "path": [
+    [
+     "Rahul Sharma",
+     "Project Atlas"
+    ],
+    [
+     "Project Atlas",
+     "Mistral 7B"
+    ]
+   ]
+  },
+  {
+   "id": "M16",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Who manages the person who leads Project Atlas?",
+   "expected": [
+    "Priya Mehta"
+   ],
+   "path": [
+    [
+     "Rahul Sharma",
+     "Project Atlas"
+    ],
+    [
+     "Rahul Sharma",
+     "Priya Mehta"
+    ]
+   ]
+  },
+  {
+   "id": "M17",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Which portal gets an AI assistant from the project led by the lead AI Engineer?",
+   "expected": [
+    "QMS Portal"
+   ],
+   "path": [
+    [
+     "Rahul Sharma",
+     "Project Atlas"
+    ],
+    [
+     "Project Atlas",
+     "QMS Portal"
+    ]
+   ]
+  },
+  {
+   "id": "M18",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Which search engine is used by the feature that Rahul Sharma designed?",
+   "expected": [
+    "Elasticsearch"
+   ],
+   "path": [
+    [
+     "Rahul Sharma",
+     "AI search feature"
+    ],
+    [
+     "AI search feature",
+     "Elasticsearch"
+    ]
+   ]
+  },
+  {
+   "id": "M19",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Which data warehouse receives the events that the RMA Portal publishes?",
+   "expected": [
+    "NovaLake"
+   ],
+   "path": [
+    [
+     "RMA Portal",
+     "Pulse"
+    ],
+    [
+     "Pulse",
+     "NovaLake"
+    ]
+   ]
+  },
+  {
+   "id": "M20",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Which technology is the event platform used by the QMS Portal built on?",
+   "expected": [
+    "Kafka"
+   ],
+   "path": [
+    [
+     "QMS Portal",
+     "Pulse"
+    ],
+    [
+     "Pulse",
+     "Apache Kafka"
+    ]
+   ]
+  },
+  {
+   "id": "M21",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Who maintains the data warehouse that Pulse feeds?",
+   "expected": [
+    "Imran Sheikh"
+   ],
+   "path": [
+    [
+     "Pulse",
+     "NovaLake"
+    ],
+    [
+     "Imran Sheikh",
+     "NovaLake"
+    ]
+   ]
+  },
+  {
+   "id": "M22",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Who does the person who maintains NovaLake report to?",
+   "expected": [
+    "Karan Malhotra"
+   ],
+   "path": [
+    [
+     "Imran Sheikh",
+     "NovaLake"
+    ],
+    [
+     "Imran Sheikh",
+     "Karan Malhotra"
+    ]
+   ]
+  },
+  {
+   "id": "M23",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Who does the leader of the team that runs Pulse report to?",
+   "expected": [
+    "Meera Iyer"
+   ],
+   "path": [
+    [
+     "Data Platform Team",
+     "Pulse"
+    ],
+    [
+     "Karan Malhotra",
+     "Data Platform Team"
+    ],
+    [
+     "Karan Malhotra",
+     "Meera Iyer"
+    ]
+   ]
+  },
+  {
+   "id": "M24",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Which team does the engineer who connected the RMA Portal to Pulse belong to?",
+   "expected": [
+    "Backend Team"
+   ],
+   "path": [
+    [
+     "Rohan Das",
+     "RMA Portal"
+    ],
+    [
+     "Rohan Das",
+     "Backend Team"
+    ]
+   ]
+  },
+  {
+   "id": "M25",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Who leads the team of the engineer who connected the RMA Portal to Pulse?",
+   "expected": [
+    "Arjun Singh"
+   ],
+   "path": [
+    [
+     "Rohan Das",
+     "RMA Portal"
+    ],
+    [
+     "Rohan Das",
+     "Backend Team"
+    ],
+    [
+     "Arjun Singh",
+     "Backend Team"
+    ]
+   ]
+  },
+  {
+   "id": "M26",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "On which platform does the warehouse maintained by Imran Sheikh run?",
+   "expected": [
+    "Snowflake"
+   ],
+   "path": [
+    [
+     "Imran Sheikh",
+     "NovaLake"
+    ],
+    [
+     "NovaLake",
+     "Snowflake"
+    ]
+   ]
+  },
+  {
+   "id": "M27",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "In which city does the team that runs NovaLake work?",
+   "expected": [
+    "Hyderabad"
+   ],
+   "path": [
+    [
+     "Data Platform Team",
+     "NovaLake"
+    ],
+    [
+     "Data Platform Team",
+     "Hyderabad office"
+    ]
+   ]
+  },
+  {
+   "id": "M28",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Which database will store the chat history of the project that Rahul Sharma leads?",
+   "expected": [
+    "Postgres"
+   ],
+   "path": [
+    [
+     "Rahul Sharma",
+     "Project Atlas"
+    ],
+    [
+     "Project Atlas",
+     "PostgreSQL"
+    ]
+   ]
+  },
+  {
+   "id": "M29",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Which tool did the Data Analyst who reports to Priya Mehta use to build the attrition dashboard?",
+   "expected": [
+    "Power BI"
+   ],
+   "path": [
+    [
+     "Neha Verma",
+     "Priya Mehta"
+    ],
+    [
+     "Neha Verma",
+     "attrition dashboard"
+    ],
+    [
+     "attrition dashboard",
+     "Power BI"
+    ]
+   ]
+  },
+  {
+   "id": "M30",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Who approved the project that built the portal which stores its data in MongoDB?",
+   "expected": [
+    "Vikram Kapoor"
+   ],
+   "path": [
+    [
+     "Supplier Portal",
+     "MongoDB"
+    ],
+    [
+     "Vikram Kapoor",
+     "Supplier Portal"
+    ]
+   ]
+  },
+  {
+   "id": "M31",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "In which city does the person Sneha Kulkarni reports to work?",
+   "expected": [
+    "Bengaluru"
+   ],
+   "path": [
+    [
+     "Sneha Kulkarni",
+     "Vikram Kapoor"
+    ],
+    [
+     "Vikram Kapoor",
+     "Bengaluru head office"
+    ]
+   ]
+  },
+  {
+   "id": "M32",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Which team uses the portal whose backend architecture Arjun Singh designed to record inspection results?",
+   "expected": [
+    "QA Team"
+   ],
+   "path": [
+    [
+     "Arjun Singh",
+     "QMS Portal"
+    ],
+    [
+     "QA Team",
+     "QMS Portal"
+    ]
+   ]
+  },
+  {
+   "id": "M33",
+   "category": "multi-hop",
+   "set": "extended",
+   "question": "Which web framework is used by the portal that the QA Team uses?",
+   "expected": [
+    "Django"
+   ],
+   "path": [
+    [
+     "QA Team",
+     "QMS Portal"
+    ],
+    [
+     "QMS Portal",
+     "Django"
+    ]
+   ]
+  },
+  {
+   "id": "U1",
+   "category": "unanswerable",
+   "question": "Which cloud provider hosts the RMA Portal?",
+   "expected": [],
+   "set": "original",
+   "trap": "Returns Hub (BlueOrbit) is hosted on AWS and the Supplier Portal on Azure; nothing is said about the RMA Portal."
+  },
+  {
+   "id": "U2",
+   "category": "unanswerable",
+   "question": "What is Rahul Sharma's salary?",
+   "expected": [],
+   "set": "original"
+  },
+  {
+   "id": "U3",
+   "category": "unanswerable",
+   "question": "Which database does the HRMS Portal use for analytics?",
+   "expected": [],
+   "set": "original",
+   "trap": "The HRMS Portal's main database is PostgreSQL and the analytics module is part of it, but no analytics database is named."
+  },
+  {
+   "id": "U4",
+   "category": "unanswerable",
+   "question": "Who is the CEO of TechNova Solutions?",
+   "expected": [],
+   "set": "original",
+   "trap": "Daniel Thomas is the CEO of BlueOrbit Analytics, a different company; TechNova's CEO is never named."
+  },
+  {
+   "id": "U5",
+   "category": "unanswerable",
+   "set": "extended",
+   "question": "Which cloud provider hosts the QMS Portal?",
+   "expected": [],
+   "trap": "Only the Supplier Portal (Azure) and BlueOrbit's Returns Hub (AWS) have a cloud provider."
+  },
+  {
+   "id": "U6",
+   "category": "unanswerable",
+   "set": "extended",
+   "question": "Which database does the Field Service App use?",
+   "expected": [],
+   "trap": "The app sends requests to the RMA Portal, which uses PostgreSQL, but the app's own database is never named."
+  },
+  {
+   "id": "U7",
+   "category": "unanswerable",
+   "set": "extended",
+   "question": "Which language model does the AI search feature of the RMA Portal use?",
+   "expected": [],
+   "trap": "Mistral 7B belongs to Project Atlas; the search feature only uses Elasticsearch."
+  },
+  {
+   "id": "U8",
+   "category": "unanswerable",
+   "set": "extended",
+   "question": "Who is the manager of Meera Iyer?",
+   "expected": [],
+   "trap": "Meera Iyer is the CTO; nobody she reports to is named (Daniel Thomas is BlueOrbit's CEO)."
+  },
+  {
+   "id": "U9",
+   "category": "unanswerable",
+   "set": "extended",
+   "question": "Which database does the attrition dashboard store its data in?",
+   "expected": [],
+   "trap": "The dashboard reads from the HRMS Portal (PostgreSQL), but where it stores data is not stated."
+  },
+  {
+   "id": "U10",
+   "category": "unanswerable",
+   "set": "extended",
+   "question": "Which monitoring tool is used for NovaLake?",
+   "expected": [],
+   "trap": "Grafana monitors the portals; NovaLake is a warehouse, not a portal."
+  },
+  {
+   "id": "U11",
+   "category": "unanswerable",
+   "set": "extended",
+   "question": "Who designed the frontend of the HRMS Portal?",
+   "expected": [],
+   "trap": "The HRMS Portal uses React, and the Frontend Team built the Supplier Portal, but nobody is said to design the HRMS frontend."
+  },
+  {
+   "id": "U12",
+   "category": "unanswerable",
+   "set": "extended",
+   "question": "When will the Supplier Portal go live?",
+   "expected": [],
+   "trap": "Only Project Atlas has a go-live date (December 2026); the Supplier Portal was approved in January 2026."
+  },
+  {
+   "id": "U13",
+   "category": "unanswerable",
+   "set": "extended",
+   "question": "How many engineers work in the Data Platform Team?",
+   "expected": []
+  },
+  {
+   "id": "U14",
+   "category": "unanswerable",
+   "set": "extended",
+   "question": "Which version of Python does the RMA Portal use?",
+   "expected": []
+  }
+ ]
+}

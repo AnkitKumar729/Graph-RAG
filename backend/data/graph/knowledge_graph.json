@@ -1,0 +1,2645 @@
+{
+ "nodes": [
+  {
+   "id": "doc:4b54045a137e79b3",
+   "kind": "Document",
+   "filename": "ai_team_meeting_notes_aug_2026.md"
+  },
+  {
+   "id": "chunk:4b54045a137e79b3-p0-c0",
+   "kind": "Chunk",
+   "document_id": "4b54045a137e79b3",
+   "page_number": null
+  },
+  {
+   "id": "ent:ai team",
+   "kind": "Entity",
+   "key": "ai team",
+   "name": "AI Team",
+   "type": "Organization"
+  },
+  {
+   "id": "ent:backend team",
+   "kind": "Entity",
+   "key": "backend team",
+   "name": "Backend Team",
+   "type": "Organization"
+  },
+  {
+   "id": "ent:attrition dashboard",
+   "kind": "Entity",
+   "key": "attrition dashboard",
+   "name": "Attrition dashboard",
+   "type": "Product"
+  },
+  {
+   "id": "ent:power bi",
+   "kind": "Entity",
+   "key": "power bi",
+   "name": "Power BI",
+   "type": "Technology"
+  },
+  {
+   "id": "ent:pulse",
+   "kind": "Entity",
+   "key": "pulse",
+   "name": "Pulse",
+   "type": "Product"
+  },
+  {
+   "id": "ent:pune office",
+   "kind": "Entity",
+   "key": "pune office",
+   "name": "Pune office",
+   "type": "Location"
+  },
+  {
+   "id": "ent:qa team",
+   "kind": "Entity",
+   "key": "qa team",
+   "name": "QA Team",
+   "type": "Organization"
+  },
+  {
+   "id": "doc:67342b91380bdcf7",
+   "kind": "Document",
+   "filename": "blueorbit_analytics_profile.md"
+  },
+  {
+   "id": "chunk:67342b91380bdcf7-p0-c0",
+   "kind": "Chunk",
+   "document_id": "67342b91380bdcf7",
+   "page_number": null
+  },
+  {
+   "id": "ent:blueorbit analytics",
+   "kind": "Entity",
+   "key": "blueorbit analytics",
+   "name": "BlueOrbit Analytics",
+   "type": "Organization"
+  },
+  {
+   "id": "ent:chennai",
+   "kind": "Entity",
+   "key": "chennai",
+   "name": "Chennai",
+   "type": "Location"
+  },
+  {
+   "id": "ent:daniel thomas",
+   "kind": "Entity",
+   "key": "daniel thomas",
+   "name": "Daniel Thomas",
+   "type": "Person"
+  },
+  {
+   "id": "ent:kavya nair",
+   "kind": "Entity",
+   "key": "kavya nair",
+   "name": "Kavya Nair",
+   "type": "Person"
+  },
+  {
+   "id": "ent:machine learning team",
+   "kind": "Entity",
+   "key": "machine learning team",
+   "name": "Machine Learning Team",
+   "type": "Organization"
+  },
+  {
+   "id": "ent:returns hub",
+   "kind": "Entity",
+   "key": "returns hub",
+   "name": "Returns Hub",
+   "type": "Product"
+  },
+  {
+   "id": "ent:python",
+   "kind": "Entity",
+   "key": "python",
+   "name": "Python",
+   "type": "Technology"
+  },
+  {
+   "id": "ent:fastapi",
+   "kind": "Entity",
+   "key": "fastapi",
+   "name": "FastAPI",
+   "type": "Technology"
+  },
+  {
+   "id": "ent:mongodb",
+   "kind": "Entity",
+   "key": "mongodb",
+   "name": "MongoDB",
+   "type": "Technology"
+  },
+  {
+   "id": "ent:amazon web services aws",
+   "kind": "Entity",
+   "key": "amazon web services aws",
+   "name": "Amazon Web Services (AWS)",
+   "type": "Technology"
+  },
+  {
+   "id": "ent:inspection cloud",
+   "kind": "Entity",
+   "key": "inspection cloud",
+   "name": "Inspection Cloud",
+   "type": "Product"
+  },
+  {
+   "id": "ent:django",
+   "kind": "Entity",
+   "key": "django",
+   "name": "Django",
+   "type": "Technology"
+  },
+  {
+   "id": "ent:mysql",
+   "kind": "Entity",
+   "key": "mysql",
+   "name": "MySQL",
+   "type": "Technology"
+  },
+  {
+   "id": "ent:defect prediction model",
+   "kind": "Entity",
+   "key": "defect prediction model",
+   "name": "defect prediction model",
+   "type": "Product"
+  },
+  {
+   "id": "ent:tamil nadu",
+   "kind": "Entity",
+   "key": "tamil nadu",
+   "name": "Tamil Nadu",
+   "type": "Location"
+  },
+  {
+   "id": "ent:karnataka",
+   "kind": "Entity",
+   "key": "karnataka",
+   "name": "Karnataka",
+   "type": "Location"
+  },
+  {
+   "id": "doc:d305a59d766a64e8",
+   "kind": "Document",
+   "filename": "choosing_a_backend_stack.md"
+  },
+  {
+   "id": "chunk:d305a59d766a64e8-p0-c0",
+   "kind": "Chunk",
+   "document_id": "d305a59d766a64e8",
+   "page_number": null
+  },
+  {
+   "id": "ent:postgresql",
+   "kind": "Entity",
+   "key": "postgresql",
+   "name": "PostgreSQL",
+   "type": "Technology"
+  },
+  {
+   "id": "ent:redis",
+   "kind": "Entity",
+   "key": "redis",
+   "name": "Redis",
+   "type": "Technology"
+  },
+  {
+   "id": "ent:elasticsearch",
+   "kind": "Entity",
+   "key": "elasticsearch",
+   "name": "Elasticsearch",
+   "type": "Technology"
+  },
+  {
+   "id": "ent:grafana",
+   "kind": "Entity",
+   "key": "grafana",
+   "name": "Grafana",
+   "type": "Technology"
+  },
+  {
+   "id": "doc:f4a86dfc45bff7af",
+   "kind": "Document",
+   "filename": "technova_applications.md"
+  },
+  {
+   "id": "chunk:f4a86dfc45bff7af-p0-c0",
+   "kind": "Chunk",
+   "document_id": "f4a86dfc45bff7af",
+   "page_number": null
+  },
+  {
+   "id": "ent:technova solutions",
+   "kind": "Entity",
+   "key": "technova solutions",
+   "name": "TechNova Solutions",
+   "type": "Organization"
+  },
+  {
+   "id": "ent:rma portal",
+   "kind": "Entity",
+   "key": "rma portal",
+   "name": "RMA Portal",
+   "type": "Product"
+  },
+  {
+   "id": "ent:rahul sharma",
+   "kind": "Entity",
+   "key": "rahul sharma",
+   "name": "Rahul Sharma",
+   "type": "Person"
+  },
+  {
+   "id": "ent:ai search feature",
+   "kind": "Entity",
+   "key": "ai search feature",
+   "name": "AI search feature",
+   "type": "Product"
+  },
+  {
+   "id": "ent:qms portal",
+   "kind": "Entity",
+   "key": "qms portal",
+   "name": "QMS Portal",
+   "type": "Product"
+  },
+  {
+   "id": "ent:arjun singh",
+   "kind": "Entity",
+   "key": "arjun singh",
+   "name": "Arjun Singh",
+   "type": "Person"
+  },
+  {
+   "id": "ent:hrms portal",
+   "kind": "Entity",
+   "key": "hrms portal",
+   "name": "HRMS Portal",
+   "type": "Product"
+  },
+  {
+   "id": "ent:neha verma",
+   "kind": "Entity",
+   "key": "neha verma",
+   "name": "Neha Verma",
+   "type": "Person"
+  },
+  {
+   "id": "ent:employee analytics module",
+   "kind": "Entity",
+   "key": "employee analytics module",
+   "name": "employee analytics module",
+   "type": "Product"
+  },
+  {
+   "id": "ent:react",
+   "kind": "Entity",
+   "key": "react",
+   "name": "React",
+   "type": "Technology"
+  },
+  {
+   "id": "chunk:f4a86dfc45bff7af-p0-c1",
+   "kind": "Chunk",
+   "document_id": "f4a86dfc45bff7af",
+   "page_number": null
+  },
+  {
+   "id": "doc:d0aafbf3f021e5af",
+   "kind": "Document",
+   "filename": "technova_data_platform.md"
+  },
+  {
+   "id": "chunk:d0aafbf3f021e5af-p0-c0",
+   "kind": "Chunk",
+   "document_id": "d0aafbf3f021e5af",
+   "page_number": null
+  },
+  {
+   "id": "ent:technova data platform",
+   "kind": "Entity",
+   "key": "technova data platform",
+   "name": "TechNova Data Platform",
+   "type": "Product"
+  },
+  {
+   "id": "ent:data platform team",
+   "kind": "Entity",
+   "key": "data platform team",
+   "name": "Data Platform Team",
+   "type": "Organization"
+  },
+  {
+   "id": "ent:karan malhotra",
+   "kind": "Entity",
+   "key": "karan malhotra",
+   "name": "Karan Malhotra",
+   "type": "Person"
+  },
+  {
+   "id": "ent:apache kafka",
+   "kind": "Entity",
+   "key": "apache kafka",
+   "name": "Apache Kafka",
+   "type": "Technology"
+  },
+  {
+   "id": "ent:rohan das",
+   "kind": "Entity",
+   "key": "rohan das",
+   "name": "Rohan Das",
+   "type": "Person"
+  },
+  {
+   "id": "ent:novalake",
+   "kind": "Entity",
+   "key": "novalake",
+   "name": "NovaLake",
+   "type": "Product"
+  },
+  {
+   "id": "ent:snowflake",
+   "kind": "Entity",
+   "key": "snowflake",
+   "name": "Snowflake",
+   "type": "Technology"
+  },
+  {
+   "id": "ent:imran sheikh",
+   "kind": "Entity",
+   "key": "imran sheikh",
+   "name": "Imran Sheikh",
+   "type": "Person"
+  },
+  {
+   "id": "doc:3b0df798e59dbc55",
+   "kind": "Document",
+   "filename": "technova_leadership_and_offices.md"
+  },
+  {
+   "id": "chunk:3b0df798e59dbc55-p0-c0",
+   "kind": "Chunk",
+   "document_id": "3b0df798e59dbc55",
+   "page_number": null
+  },
+  {
+   "id": "ent:meera iyer",
+   "kind": "Entity",
+   "key": "meera iyer",
+   "name": "Meera Iyer",
+   "type": "Person"
+  },
+  {
+   "id": "ent:vikram kapoor",
+   "kind": "Entity",
+   "key": "vikram kapoor",
+   "name": "Vikram Kapoor",
+   "type": "Person"
+  },
+  {
+   "id": "ent:priya mehta",
+   "kind": "Entity",
+   "key": "priya mehta",
+   "name": "Priya Mehta",
+   "type": "Person"
+  },
+  {
+   "id": "ent:sneha kulkarni",
+   "kind": "Entity",
+   "key": "sneha kulkarni",
+   "name": "Sneha Kulkarni",
+   "type": "Person"
+  },
+  {
+   "id": "ent:frontend team",
+   "kind": "Entity",
+   "key": "frontend team",
+   "name": "Frontend Team",
+   "type": "Organization"
+  },
+  {
+   "id": "ent:ananya rao",
+   "kind": "Entity",
+   "key": "ananya rao",
+   "name": "Ananya Rao",
+   "type": "Person"
+  },
+  {
+   "id": "ent:fatima khan",
+   "kind": "Entity",
+   "key": "fatima khan",
+   "name": "Fatima Khan",
+   "type": "Person"
+  },
+  {
+   "id": "chunk:3b0df798e59dbc55-p0-c1",
+   "kind": "Chunk",
+   "document_id": "3b0df798e59dbc55",
+   "page_number": null
+  },
+  {
+   "id": "ent:bengaluru head office",
+   "kind": "Entity",
+   "key": "bengaluru head office",
+   "name": "Bengaluru head office",
+   "type": "Location"
+  },
+  {
+   "id": "ent:hyderabad office",
+   "kind": "Entity",
+   "key": "hyderabad office",
+   "name": "Hyderabad office",
+   "type": "Location"
+  },
+  {
+   "id": "doc:a88f605ec0dcec1c",
+   "kind": "Document",
+   "filename": "technova_new_products_2026.md"
+  },
+  {
+   "id": "chunk:a88f605ec0dcec1c-p0-c0",
+   "kind": "Chunk",
+   "document_id": "a88f605ec0dcec1c",
+   "page_number": null
+  },
+  {
+   "id": "ent:supplier portal",
+   "kind": "Entity",
+   "key": "supplier portal",
+   "name": "Supplier Portal",
+   "type": "Product"
+  },
+  {
+   "id": "ent:next.js",
+   "kind": "Entity",
+   "key": "next.js",
+   "name": "Next.js",
+   "type": "Technology"
+  },
+  {
+   "id": "ent:node.js",
+   "kind": "Entity",
+   "key": "node.js",
+   "name": "Node.js",
+   "type": "Technology"
+  },
+  {
+   "id": "ent:microsoft azure",
+   "kind": "Entity",
+   "key": "microsoft azure",
+   "name": "Microsoft Azure",
+   "type": "Technology"
+  },
+  {
+   "id": "ent:field service app",
+   "kind": "Entity",
+   "key": "field service app",
+   "name": "Field Service App",
+   "type": "Product"
+  },
+  {
+   "id": "ent:flutter",
+   "kind": "Entity",
+   "key": "flutter",
+   "name": "Flutter",
+   "type": "Technology"
+  },
+  {
+   "id": "ent:project atlas",
+   "kind": "Entity",
+   "key": "project atlas",
+   "name": "Project Atlas",
+   "type": "Product"
+  },
+  {
+   "id": "ent:mistral 7b",
+   "kind": "Entity",
+   "key": "mistral 7b",
+   "name": "Mistral 7B",
+   "type": "Technology"
+  },
+  {
+   "id": "doc:042b04840e049760",
+   "kind": "Document",
+   "filename": "technova_people_and_teams.md"
+  },
+  {
+   "id": "chunk:042b04840e049760-p0-c0",
+   "kind": "Chunk",
+   "document_id": "042b04840e049760",
+   "page_number": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "doc:4b54045a137e79b3",
+   "target": "chunk:4b54045a137e79b3-p0-c0",
+   "key": "CONTAINS",
+   "type": "CONTAINS"
+  },
+  {
+   "source": "chunk:4b54045a137e79b3-p0-c0",
+   "target": "ent:ai team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:4b54045a137e79b3-p0-c0",
+   "target": "ent:backend team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:4b54045a137e79b3-p0-c0",
+   "target": "ent:attrition dashboard",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:4b54045a137e79b3-p0-c0",
+   "target": "ent:power bi",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:4b54045a137e79b3-p0-c0",
+   "target": "ent:pulse",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:4b54045a137e79b3-p0-c0",
+   "target": "ent:pune office",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:4b54045a137e79b3-p0-c0",
+   "target": "ent:qa team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:4b54045a137e79b3-p0-c0",
+   "target": "ent:postgresql",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:4b54045a137e79b3-p0-c0",
+   "target": "ent:rahul sharma",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:4b54045a137e79b3-p0-c0",
+   "target": "ent:neha verma",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:4b54045a137e79b3-p0-c0",
+   "target": "ent:hrms portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:4b54045a137e79b3-p0-c0",
+   "target": "ent:rma portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:4b54045a137e79b3-p0-c0",
+   "target": "ent:rohan das",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:4b54045a137e79b3-p0-c0",
+   "target": "ent:priya mehta",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:4b54045a137e79b3-p0-c0",
+   "target": "ent:project atlas",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "ent:ai team",
+   "target": "ent:pune office",
+   "key": "WORKS_IN",
+   "type": "WORKS_IN",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:ai team",
+   "target": "ent:pune office",
+   "key": "WORKS_FROM",
+   "type": "WORKS_FROM",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c1"
+   ]
+  },
+  {
+   "source": "ent:backend team",
+   "target": "ent:bengaluru head office",
+   "key": "WORKS_FROM",
+   "type": "WORKS_FROM",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c1"
+   ]
+  },
+  {
+   "source": "ent:backend team",
+   "target": "ent:bengaluru head office",
+   "key": "WORKS_IN",
+   "type": "WORKS_IN",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:backend team",
+   "target": "ent:ai team",
+   "key": "COLLABORATES_WITH",
+   "type": "COLLABORATES_WITH",
+   "chunk_ids": [
+    "042b04840e049760-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:attrition dashboard",
+   "target": "ent:power bi",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "4b54045a137e79b3-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:attrition dashboard",
+   "target": "ent:hrms portal",
+   "key": "READS_DATA_FROM",
+   "type": "READS_DATA_FROM",
+   "chunk_ids": [
+    "4b54045a137e79b3-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:pulse",
+   "target": "ent:technova data platform",
+   "key": "IS_A",
+   "type": "IS_A",
+   "chunk_ids": [
+    "d0aafbf3f021e5af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:pulse",
+   "target": "ent:technova solutions",
+   "key": "PART_OF",
+   "type": "PART_OF",
+   "chunk_ids": [
+    "d0aafbf3f021e5af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:pulse",
+   "target": "ent:apache kafka",
+   "key": "BUILT_ON",
+   "type": "BUILT_ON",
+   "chunk_ids": [
+    "d0aafbf3f021e5af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:pulse",
+   "target": "ent:novalake",
+   "key": "FEEDS",
+   "type": "FEEDS",
+   "chunk_ids": [
+    "d0aafbf3f021e5af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:qa team",
+   "target": "ent:qms portal",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:qa team",
+   "target": "ent:pune office",
+   "key": "WORKS_IN",
+   "type": "WORKS_IN",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:qa team",
+   "target": "ent:pune office",
+   "key": "WORKS_FROM",
+   "type": "WORKS_FROM",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c1"
+   ]
+  },
+  {
+   "source": "doc:67342b91380bdcf7",
+   "target": "chunk:67342b91380bdcf7-p0-c0",
+   "key": "CONTAINS",
+   "type": "CONTAINS"
+  },
+  {
+   "source": "chunk:67342b91380bdcf7-p0-c0",
+   "target": "ent:blueorbit analytics",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:67342b91380bdcf7-p0-c0",
+   "target": "ent:chennai",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:67342b91380bdcf7-p0-c0",
+   "target": "ent:daniel thomas",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:67342b91380bdcf7-p0-c0",
+   "target": "ent:kavya nair",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:67342b91380bdcf7-p0-c0",
+   "target": "ent:machine learning team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:67342b91380bdcf7-p0-c0",
+   "target": "ent:returns hub",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:67342b91380bdcf7-p0-c0",
+   "target": "ent:python",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:67342b91380bdcf7-p0-c0",
+   "target": "ent:fastapi",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:67342b91380bdcf7-p0-c0",
+   "target": "ent:mongodb",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:67342b91380bdcf7-p0-c0",
+   "target": "ent:amazon web services aws",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:67342b91380bdcf7-p0-c0",
+   "target": "ent:inspection cloud",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:67342b91380bdcf7-p0-c0",
+   "target": "ent:django",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:67342b91380bdcf7-p0-c0",
+   "target": "ent:mysql",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:67342b91380bdcf7-p0-c0",
+   "target": "ent:defect prediction model",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:67342b91380bdcf7-p0-c0",
+   "target": "ent:tamil nadu",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:67342b91380bdcf7-p0-c0",
+   "target": "ent:karnataka",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "ent:blueorbit analytics",
+   "target": "ent:chennai",
+   "key": "BASED_IN",
+   "type": "BASED_IN",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:blueorbit analytics",
+   "target": "ent:tamil nadu",
+   "key": "WORKS_WITH",
+   "type": "WORKS_WITH",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:blueorbit analytics",
+   "target": "ent:karnataka",
+   "key": "WORKS_WITH",
+   "type": "WORKS_WITH",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:daniel thomas",
+   "target": "ent:blueorbit analytics",
+   "key": "IS_CEO_OF",
+   "type": "IS_CEO_OF",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:kavya nair",
+   "target": "ent:machine learning team",
+   "key": "LEADS",
+   "type": "LEADS",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:kavya nair",
+   "target": "ent:daniel thomas",
+   "key": "REPORTS_TO",
+   "type": "REPORTS_TO",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:kavya nair",
+   "target": "ent:defect prediction model",
+   "key": "DESIGNED",
+   "type": "DESIGNED",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:machine learning team",
+   "target": "ent:blueorbit analytics",
+   "key": "PART_OF",
+   "type": "PART_OF",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:returns hub",
+   "target": "ent:blueorbit analytics",
+   "key": "PART_OF",
+   "type": "PART_OF",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:returns hub",
+   "target": "ent:python",
+   "key": "WRITTEN_IN",
+   "type": "WRITTEN_IN",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:returns hub",
+   "target": "ent:fastapi",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:returns hub",
+   "target": "ent:mongodb",
+   "key": "STORES_DATA_IN",
+   "type": "STORES_DATA_IN",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:returns hub",
+   "target": "ent:amazon web services aws",
+   "key": "HOSTED_ON",
+   "type": "HOSTED_ON",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:fastapi",
+   "target": "ent:python",
+   "key": "IS_A",
+   "type": "IS_A",
+   "chunk_ids": [
+    "d305a59d766a64e8-p0-c0",
+    "f4a86dfc45bff7af-p0-c0",
+    "f4a86dfc45bff7af-p0-c1"
+   ]
+  },
+  {
+   "source": "ent:fastapi",
+   "target": "ent:postgresql",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "d305a59d766a64e8-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:fastapi",
+   "target": "ent:mongodb",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "d305a59d766a64e8-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:fastapi",
+   "target": "ent:redis",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "d305a59d766a64e8-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:fastapi",
+   "target": "ent:elasticsearch",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "d305a59d766a64e8-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:fastapi",
+   "target": "ent:power bi",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "d305a59d766a64e8-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:fastapi",
+   "target": "ent:grafana",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "d305a59d766a64e8-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:inspection cloud",
+   "target": "ent:blueorbit analytics",
+   "key": "PART_OF",
+   "type": "PART_OF",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:inspection cloud",
+   "target": "ent:django",
+   "key": "BUILT_WITH",
+   "type": "BUILT_WITH",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:inspection cloud",
+   "target": "ent:mysql",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:inspection cloud",
+   "target": "ent:defect prediction model",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "67342b91380bdcf7-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:django",
+   "target": "ent:python",
+   "key": "IS_A",
+   "type": "IS_A",
+   "chunk_ids": [
+    "d305a59d766a64e8-p0-c0",
+    "f4a86dfc45bff7af-p0-c0",
+    "f4a86dfc45bff7af-p0-c1"
+   ]
+  },
+  {
+   "source": "ent:django",
+   "target": "ent:postgresql",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "d305a59d766a64e8-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:django",
+   "target": "ent:mongodb",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "d305a59d766a64e8-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:django",
+   "target": "ent:redis",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "d305a59d766a64e8-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:django",
+   "target": "ent:elasticsearch",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "d305a59d766a64e8-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:django",
+   "target": "ent:power bi",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "d305a59d766a64e8-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:django",
+   "target": "ent:grafana",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "d305a59d766a64e8-p0-c0"
+   ]
+  },
+  {
+   "source": "doc:d305a59d766a64e8",
+   "target": "chunk:d305a59d766a64e8-p0-c0",
+   "key": "CONTAINS",
+   "type": "CONTAINS"
+  },
+  {
+   "source": "chunk:d305a59d766a64e8-p0-c0",
+   "target": "ent:python",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d305a59d766a64e8-p0-c0",
+   "target": "ent:django",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d305a59d766a64e8-p0-c0",
+   "target": "ent:fastapi",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d305a59d766a64e8-p0-c0",
+   "target": "ent:postgresql",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d305a59d766a64e8-p0-c0",
+   "target": "ent:mongodb",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d305a59d766a64e8-p0-c0",
+   "target": "ent:redis",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d305a59d766a64e8-p0-c0",
+   "target": "ent:elasticsearch",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d305a59d766a64e8-p0-c0",
+   "target": "ent:power bi",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d305a59d766a64e8-p0-c0",
+   "target": "ent:grafana",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "doc:f4a86dfc45bff7af",
+   "target": "chunk:f4a86dfc45bff7af-p0-c0",
+   "key": "CONTAINS",
+   "type": "CONTAINS"
+  },
+  {
+   "source": "doc:f4a86dfc45bff7af",
+   "target": "chunk:f4a86dfc45bff7af-p0-c1",
+   "key": "CONTAINS",
+   "type": "CONTAINS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c0",
+   "target": "ent:technova solutions",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c0",
+   "target": "ent:rma portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c0",
+   "target": "ent:rahul sharma",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c0",
+   "target": "ent:ai search feature",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c0",
+   "target": "ent:python",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c0",
+   "target": "ent:fastapi",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c0",
+   "target": "ent:postgresql",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c0",
+   "target": "ent:redis",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c0",
+   "target": "ent:qms portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c0",
+   "target": "ent:arjun singh",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c0",
+   "target": "ent:django",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c0",
+   "target": "ent:hrms portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c0",
+   "target": "ent:neha verma",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c0",
+   "target": "ent:employee analytics module",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c0",
+   "target": "ent:react",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "ent:technova solutions",
+   "target": "ent:pune office",
+   "key": "HAS_OFFICE_IN",
+   "type": "HAS_OFFICE_IN",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:technova solutions",
+   "target": "ent:bengaluru head office",
+   "key": "HAS_OFFICE_IN",
+   "type": "HAS_OFFICE_IN",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:technova solutions",
+   "target": "ent:hyderabad office",
+   "key": "HAS_OFFICE_IN",
+   "type": "HAS_OFFICE_IN",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:technova solutions",
+   "target": "ent:supplier portal",
+   "key": "DEVELOPS",
+   "type": "DEVELOPS",
+   "chunk_ids": [
+    "a88f605ec0dcec1c-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:technova solutions",
+   "target": "ent:rma portal",
+   "key": "DEVELOPS",
+   "type": "DEVELOPS",
+   "chunk_ids": [
+    "042b04840e049760-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:technova solutions",
+   "target": "ent:qms portal",
+   "key": "DEVELOPS",
+   "type": "DEVELOPS",
+   "chunk_ids": [
+    "042b04840e049760-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:technova solutions",
+   "target": "ent:hrms portal",
+   "key": "DEVELOPS",
+   "type": "DEVELOPS",
+   "chunk_ids": [
+    "042b04840e049760-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rma portal",
+   "target": "ent:technova solutions",
+   "key": "PART_OF",
+   "type": "PART_OF",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rma portal",
+   "target": "ent:python",
+   "key": "WRITTEN_IN",
+   "type": "WRITTEN_IN",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rma portal",
+   "target": "ent:python",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c1"
+   ]
+  },
+  {
+   "source": "ent:rma portal",
+   "target": "ent:fastapi",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0",
+    "f4a86dfc45bff7af-p0-c1"
+   ]
+  },
+  {
+   "source": "ent:rma portal",
+   "target": "ent:postgresql",
+   "key": "STORES_DATA_IN",
+   "type": "STORES_DATA_IN",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rma portal",
+   "target": "ent:postgresql",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c1"
+   ]
+  },
+  {
+   "source": "ent:rma portal",
+   "target": "ent:redis",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rma portal",
+   "target": "ent:pulse",
+   "key": "PUBLISHES_TO",
+   "type": "PUBLISHES_TO",
+   "chunk_ids": [
+    "4b54045a137e79b3-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rma portal",
+   "target": "ent:pulse",
+   "key": "PUBLISHES_EVENTS_TO",
+   "type": "PUBLISHES_EVENTS_TO",
+   "chunk_ids": [
+    "d0aafbf3f021e5af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rma portal",
+   "target": "ent:pulse",
+   "key": "CONNECTED_TO",
+   "type": "CONNECTED_TO",
+   "chunk_ids": [
+    "d0aafbf3f021e5af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rahul sharma",
+   "target": "ent:ai search feature",
+   "key": "DESIGNED",
+   "type": "DESIGNED",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0",
+    "a88f605ec0dcec1c-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rahul sharma",
+   "target": "ent:backend team",
+   "key": "PART_OF",
+   "type": "PART_OF",
+   "chunk_ids": [
+    "4b54045a137e79b3-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rahul sharma",
+   "target": "ent:qa team",
+   "key": "SHARED_WITH",
+   "type": "SHARED_WITH",
+   "chunk_ids": [
+    "4b54045a137e79b3-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rahul sharma",
+   "target": "ent:project atlas",
+   "key": "LEADS",
+   "type": "LEADS",
+   "chunk_ids": [
+    "a88f605ec0dcec1c-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rahul sharma",
+   "target": "ent:project atlas",
+   "key": "DEVELOPS",
+   "type": "DEVELOPS",
+   "chunk_ids": [
+    "4b54045a137e79b3-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rahul sharma",
+   "target": "ent:ai team",
+   "key": "WORKS_IN",
+   "type": "WORKS_IN",
+   "chunk_ids": [
+    "042b04840e049760-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rahul sharma",
+   "target": "ent:priya mehta",
+   "key": "REPORTS_TO",
+   "type": "REPORTS_TO",
+   "chunk_ids": [
+    "042b04840e049760-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:ai search feature",
+   "target": "ent:rma portal",
+   "key": "PART_OF",
+   "type": "PART_OF",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0",
+    "a88f605ec0dcec1c-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:ai search feature",
+   "target": "ent:elasticsearch",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "a88f605ec0dcec1c-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:qms portal",
+   "target": "ent:technova solutions",
+   "key": "PART_OF",
+   "type": "PART_OF",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:qms portal",
+   "target": "ent:python",
+   "key": "BUILT_WITH",
+   "type": "BUILT_WITH",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:qms portal",
+   "target": "ent:django",
+   "key": "BUILT_WITH",
+   "type": "BUILT_WITH",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:qms portal",
+   "target": "ent:django",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c1"
+   ]
+  },
+  {
+   "source": "ent:qms portal",
+   "target": "ent:postgresql",
+   "key": "STORES_DATA_IN",
+   "type": "STORES_DATA_IN",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:qms portal",
+   "target": "ent:postgresql",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c1"
+   ]
+  },
+  {
+   "source": "ent:qms portal",
+   "target": "ent:redis",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:qms portal",
+   "target": "ent:pulse",
+   "key": "PUBLISHES_EVENTS_TO",
+   "type": "PUBLISHES_EVENTS_TO",
+   "chunk_ids": [
+    "d0aafbf3f021e5af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:arjun singh",
+   "target": "ent:qms portal",
+   "key": "DESIGNED",
+   "type": "DESIGNED",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:arjun singh",
+   "target": "ent:backend team",
+   "key": "LEADS",
+   "type": "LEADS",
+   "chunk_ids": [
+    "042b04840e049760-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:arjun singh",
+   "target": "ent:vikram kapoor",
+   "key": "REPORTS_TO",
+   "type": "REPORTS_TO",
+   "chunk_ids": [
+    "042b04840e049760-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:hrms portal",
+   "target": "ent:technova solutions",
+   "key": "PART_OF",
+   "type": "PART_OF",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:hrms portal",
+   "target": "ent:react",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0",
+    "f4a86dfc45bff7af-p0-c1"
+   ]
+  },
+  {
+   "source": "ent:hrms portal",
+   "target": "ent:fastapi",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0",
+    "f4a86dfc45bff7af-p0-c1"
+   ]
+  },
+  {
+   "source": "ent:hrms portal",
+   "target": "ent:postgresql",
+   "key": "STORES_DATA_IN",
+   "type": "STORES_DATA_IN",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:neha verma",
+   "target": "ent:employee analytics module",
+   "key": "BUILT",
+   "type": "BUILT",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:neha verma",
+   "target": "ent:backend team",
+   "key": "PART_OF",
+   "type": "PART_OF",
+   "chunk_ids": [
+    "4b54045a137e79b3-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:neha verma",
+   "target": "ent:attrition dashboard",
+   "key": "BUILT",
+   "type": "BUILT",
+   "chunk_ids": [
+    "4b54045a137e79b3-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:neha verma",
+   "target": "ent:ai team",
+   "key": "WORKS_IN",
+   "type": "WORKS_IN",
+   "chunk_ids": [
+    "042b04840e049760-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:neha verma",
+   "target": "ent:priya mehta",
+   "key": "REPORTS_TO",
+   "type": "REPORTS_TO",
+   "chunk_ids": [
+    "042b04840e049760-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:employee analytics module",
+   "target": "ent:hrms portal",
+   "key": "PART_OF",
+   "type": "PART_OF",
+   "chunk_ids": [
+    "f4a86dfc45bff7af-p0-c0"
+   ]
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c1",
+   "target": "ent:fastapi",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c1",
+   "target": "ent:python",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c1",
+   "target": "ent:django",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c1",
+   "target": "ent:rma portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c1",
+   "target": "ent:postgresql",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c1",
+   "target": "ent:qms portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c1",
+   "target": "ent:hrms portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:f4a86dfc45bff7af-p0-c1",
+   "target": "ent:react",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "doc:d0aafbf3f021e5af",
+   "target": "chunk:d0aafbf3f021e5af-p0-c0",
+   "key": "CONTAINS",
+   "type": "CONTAINS"
+  },
+  {
+   "source": "chunk:d0aafbf3f021e5af-p0-c0",
+   "target": "ent:technova data platform",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d0aafbf3f021e5af-p0-c0",
+   "target": "ent:data platform team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d0aafbf3f021e5af-p0-c0",
+   "target": "ent:karan malhotra",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d0aafbf3f021e5af-p0-c0",
+   "target": "ent:pulse",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d0aafbf3f021e5af-p0-c0",
+   "target": "ent:technova solutions",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d0aafbf3f021e5af-p0-c0",
+   "target": "ent:apache kafka",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d0aafbf3f021e5af-p0-c0",
+   "target": "ent:rma portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d0aafbf3f021e5af-p0-c0",
+   "target": "ent:qms portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d0aafbf3f021e5af-p0-c0",
+   "target": "ent:rohan das",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d0aafbf3f021e5af-p0-c0",
+   "target": "ent:novalake",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d0aafbf3f021e5af-p0-c0",
+   "target": "ent:snowflake",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d0aafbf3f021e5af-p0-c0",
+   "target": "ent:imran sheikh",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:d0aafbf3f021e5af-p0-c0",
+   "target": "ent:grafana",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "ent:technova data platform",
+   "target": "ent:grafana",
+   "key": "MONITORED_WITH",
+   "type": "MONITORED_WITH",
+   "chunk_ids": [
+    "d0aafbf3f021e5af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:data platform team",
+   "target": "ent:pulse",
+   "key": "RUNS",
+   "type": "RUNS",
+   "chunk_ids": [
+    "d0aafbf3f021e5af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:data platform team",
+   "target": "ent:novalake",
+   "key": "RUNS",
+   "type": "RUNS",
+   "chunk_ids": [
+    "d0aafbf3f021e5af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:data platform team",
+   "target": "ent:grafana",
+   "key": "OWNS",
+   "type": "OWNS",
+   "chunk_ids": [
+    "d0aafbf3f021e5af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:data platform team",
+   "target": "ent:hyderabad office",
+   "key": "WORKS_FROM",
+   "type": "WORKS_FROM",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c1"
+   ]
+  },
+  {
+   "source": "ent:karan malhotra",
+   "target": "ent:data platform team",
+   "key": "LEADS",
+   "type": "LEADS",
+   "chunk_ids": [
+    "d0aafbf3f021e5af-p0-c0",
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:karan malhotra",
+   "target": "ent:meera iyer",
+   "key": "REPORTS_TO",
+   "type": "REPORTS_TO",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rohan das",
+   "target": "ent:rma portal",
+   "key": "CONNECTED",
+   "type": "CONNECTED",
+   "chunk_ids": [
+    "d0aafbf3f021e5af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rohan das",
+   "target": "ent:rma portal",
+   "key": "CONFIRMED",
+   "type": "CONFIRMED",
+   "chunk_ids": [
+    "4b54045a137e79b3-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rohan das",
+   "target": "ent:backend team",
+   "key": "PART_OF",
+   "type": "PART_OF",
+   "chunk_ids": [
+    "4b54045a137e79b3-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rohan das",
+   "target": "ent:backend team",
+   "key": "WORKS_IN",
+   "type": "WORKS_IN",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:rohan das",
+   "target": "ent:arjun singh",
+   "key": "REPORTS_TO",
+   "type": "REPORTS_TO",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:novalake",
+   "target": "ent:technova data platform",
+   "key": "IS_A",
+   "type": "IS_A",
+   "chunk_ids": [
+    "d0aafbf3f021e5af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:novalake",
+   "target": "ent:snowflake",
+   "key": "RUNS_ON",
+   "type": "RUNS_ON",
+   "chunk_ids": [
+    "d0aafbf3f021e5af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:imran sheikh",
+   "target": "ent:novalake",
+   "key": "MAINTAINS",
+   "type": "MAINTAINS",
+   "chunk_ids": [
+    "d0aafbf3f021e5af-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:imran sheikh",
+   "target": "ent:data platform team",
+   "key": "WORKS_IN",
+   "type": "WORKS_IN",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:imran sheikh",
+   "target": "ent:karan malhotra",
+   "key": "REPORTS_TO",
+   "type": "REPORTS_TO",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "doc:3b0df798e59dbc55",
+   "target": "chunk:3b0df798e59dbc55-p0-c0",
+   "key": "CONTAINS",
+   "type": "CONTAINS"
+  },
+  {
+   "source": "doc:3b0df798e59dbc55",
+   "target": "chunk:3b0df798e59dbc55-p0-c1",
+   "key": "CONTAINS",
+   "type": "CONTAINS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:technova solutions",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:meera iyer",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:vikram kapoor",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:priya mehta",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:ai team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:karan malhotra",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:data platform team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:sneha kulkarni",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:frontend team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:ananya rao",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:fatima khan",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:qa team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:qms portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:rohan das",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:backend team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:arjun singh",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:imran sheikh",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:pune office",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:bengaluru head office",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c0",
+   "target": "ent:hyderabad office",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "ent:meera iyer",
+   "target": "ent:technova solutions",
+   "key": "WORKS_IN",
+   "type": "WORKS_IN",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:meera iyer",
+   "target": "ent:bengaluru head office",
+   "key": "WORKS_FROM",
+   "type": "WORKS_FROM",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c1"
+   ]
+  },
+  {
+   "source": "ent:vikram kapoor",
+   "target": "ent:meera iyer",
+   "key": "REPORTS_TO",
+   "type": "REPORTS_TO",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:vikram kapoor",
+   "target": "ent:bengaluru head office",
+   "key": "WORKS_FROM",
+   "type": "WORKS_FROM",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c1"
+   ]
+  },
+  {
+   "source": "ent:vikram kapoor",
+   "target": "ent:supplier portal",
+   "key": "APPROVED",
+   "type": "APPROVED",
+   "chunk_ids": [
+    "a88f605ec0dcec1c-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:priya mehta",
+   "target": "ent:meera iyer",
+   "key": "REPORTS_TO",
+   "type": "REPORTS_TO",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:priya mehta",
+   "target": "ent:ai team",
+   "key": "MANAGES",
+   "type": "MANAGES",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0",
+    "042b04840e049760-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:priya mehta",
+   "target": "ent:pune office",
+   "key": "HIRING_FOR",
+   "type": "HIRING_FOR",
+   "chunk_ids": [
+    "4b54045a137e79b3-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:sneha kulkarni",
+   "target": "ent:frontend team",
+   "key": "LEADS",
+   "type": "LEADS",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:sneha kulkarni",
+   "target": "ent:vikram kapoor",
+   "key": "REPORTS_TO",
+   "type": "REPORTS_TO",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:frontend team",
+   "target": "ent:bengaluru head office",
+   "key": "WORKS_FROM",
+   "type": "WORKS_FROM",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c1"
+   ]
+  },
+  {
+   "source": "ent:frontend team",
+   "target": "ent:bengaluru head office",
+   "key": "WORKS_IN",
+   "type": "WORKS_IN",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:frontend team",
+   "target": "ent:supplier portal",
+   "key": "BUILT",
+   "type": "BUILT",
+   "chunk_ids": [
+    "a88f605ec0dcec1c-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:ananya rao",
+   "target": "ent:frontend team",
+   "key": "WORKS_IN",
+   "type": "WORKS_IN",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:ananya rao",
+   "target": "ent:sneha kulkarni",
+   "key": "REPORTS_TO",
+   "type": "REPORTS_TO",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:ananya rao",
+   "target": "ent:field service app",
+   "key": "BUILT",
+   "type": "BUILT",
+   "chunk_ids": [
+    "a88f605ec0dcec1c-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:fatima khan",
+   "target": "ent:qa team",
+   "key": "LEADS",
+   "type": "LEADS",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:fatima khan",
+   "target": "ent:vikram kapoor",
+   "key": "REPORTS_TO",
+   "type": "REPORTS_TO",
+   "chunk_ids": [
+    "3b0df798e59dbc55-p0-c0"
+   ]
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c1",
+   "target": "ent:backend team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c1",
+   "target": "ent:frontend team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c1",
+   "target": "ent:bengaluru head office",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c1",
+   "target": "ent:ai team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c1",
+   "target": "ent:qa team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c1",
+   "target": "ent:pune office",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c1",
+   "target": "ent:data platform team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c1",
+   "target": "ent:hyderabad office",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c1",
+   "target": "ent:meera iyer",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:3b0df798e59dbc55-p0-c1",
+   "target": "ent:vikram kapoor",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "doc:a88f605ec0dcec1c",
+   "target": "chunk:a88f605ec0dcec1c-p0-c0",
+   "key": "CONTAINS",
+   "type": "CONTAINS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:technova solutions",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:supplier portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:frontend team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:next.js",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:node.js",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:mongodb",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:microsoft azure",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:vikram kapoor",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:field service app",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:flutter",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:rma portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:project atlas",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:qms portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:rahul sharma",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:mistral 7b",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:ai search feature",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:elasticsearch",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:a88f605ec0dcec1c-p0-c0",
+   "target": "ent:ananya rao",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "ent:supplier portal",
+   "target": "ent:next.js",
+   "key": "WRITTEN_IN",
+   "type": "WRITTEN_IN",
+   "chunk_ids": [
+    "a88f605ec0dcec1c-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:supplier portal",
+   "target": "ent:node.js",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "a88f605ec0dcec1c-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:supplier portal",
+   "target": "ent:mongodb",
+   "key": "STORES_DATA_IN",
+   "type": "STORES_DATA_IN",
+   "chunk_ids": [
+    "a88f605ec0dcec1c-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:supplier portal",
+   "target": "ent:microsoft azure",
+   "key": "HOSTED_ON",
+   "type": "HOSTED_ON",
+   "chunk_ids": [
+    "a88f605ec0dcec1c-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:field service app",
+   "target": "ent:flutter",
+   "key": "WRITTEN_IN",
+   "type": "WRITTEN_IN",
+   "chunk_ids": [
+    "a88f605ec0dcec1c-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:field service app",
+   "target": "ent:rma portal",
+   "key": "SENDS_DATA_TO",
+   "type": "SENDS_DATA_TO",
+   "chunk_ids": [
+    "a88f605ec0dcec1c-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:project atlas",
+   "target": "ent:qms portal",
+   "key": "PART_OF",
+   "type": "PART_OF",
+   "chunk_ids": [
+    "a88f605ec0dcec1c-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:project atlas",
+   "target": "ent:mistral 7b",
+   "key": "USES",
+   "type": "USES",
+   "chunk_ids": [
+    "a88f605ec0dcec1c-p0-c0"
+   ]
+  },
+  {
+   "source": "ent:project atlas",
+   "target": "ent:postgresql",
+   "key": "STORES_DATA_IN",
+   "type": "STORES_DATA_IN",
+   "chunk_ids": [
+    "4b54045a137e79b3-p0-c0"
+   ]
+  },
+  {
+   "source": "doc:042b04840e049760",
+   "target": "chunk:042b04840e049760-p0-c0",
+   "key": "CONTAINS",
+   "type": "CONTAINS"
+  },
+  {
+   "source": "chunk:042b04840e049760-p0-c0",
+   "target": "ent:technova solutions",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:042b04840e049760-p0-c0",
+   "target": "ent:rma portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:042b04840e049760-p0-c0",
+   "target": "ent:qms portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:042b04840e049760-p0-c0",
+   "target": "ent:hrms portal",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:042b04840e049760-p0-c0",
+   "target": "ent:ai team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:042b04840e049760-p0-c0",
+   "target": "ent:rahul sharma",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:042b04840e049760-p0-c0",
+   "target": "ent:priya mehta",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:042b04840e049760-p0-c0",
+   "target": "ent:neha verma",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:042b04840e049760-p0-c0",
+   "target": "ent:backend team",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:042b04840e049760-p0-c0",
+   "target": "ent:arjun singh",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  },
+  {
+   "source": "chunk:042b04840e049760-p0-c0",
+   "target": "ent:vikram kapoor",
+   "key": "MENTIONS",
+   "type": "MENTIONS"
+  }
+ ]
+}

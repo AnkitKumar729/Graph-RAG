@@ -1,0 +1,3 @@
+# Notes: Choosing a Backend Stack for Internal Portals
+
+Many companies build internal portals with Python. Django is a full web framework that comes with an admin panel and an ORM, so it suits form-heavy applications. FastAPI is a lighter framework that is popular for APIs and machine learning services. For the database, PostgreSQL is the usual choice for structured business data, while MongoDB suits documents whose shape changes often. Redis is commonly added for caching and for background job queues. Elasticsearch is used when users need fast full-text search. For dashboards, teams often use Power BI or Grafana. None of these choices is right for every project: the skills of the team matter as much as the tools.

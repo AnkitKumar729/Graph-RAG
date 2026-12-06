@@ -1,0 +1,525 @@
+{
+ "top_k": 2,
+ "max_facts": 30,
+ "answer_in_context": {
+  "vector": {
+   "D1": true,
+   "D2": true,
+   "D3": true,
+   "D4": true,
+   "D5": true,
+   "D6": true,
+   "D7": true,
+   "D8": true,
+   "D9": true,
+   "D10": true,
+   "D11": true,
+   "D12": true,
+   "D13": true,
+   "D14": true,
+   "D15": true,
+   "D16": true,
+   "D17": true,
+   "D18": true,
+   "D19": true,
+   "M1": true,
+   "M2": false,
+   "M3": true,
+   "M4": true,
+   "M5": true,
+   "M6": false,
+   "M7": true,
+   "M8": true,
+   "M9": false,
+   "M10": true,
+   "M11": false,
+   "M12": true,
+   "M13": true,
+   "M14": true,
+   "M15": false,
+   "M16": false,
+   "M17": true,
+   "M18": true,
+   "M19": true,
+   "M20": true,
+   "M21": true,
+   "M22": true,
+   "M23": false,
+   "M24": false,
+   "M25": false,
+   "M26": true,
+   "M27": true,
+   "M28": true,
+   "M29": true,
+   "M30": true,
+   "M31": true,
+   "M32": false,
+   "M33": true
+  },
+  "hybrid-v1": {
+   "D1": true,
+   "D2": true,
+   "D3": true,
+   "D4": true,
+   "D5": true,
+   "D6": true,
+   "D7": true,
+   "D8": true,
+   "D9": true,
+   "D10": true,
+   "D11": true,
+   "D12": true,
+   "D13": true,
+   "D14": true,
+   "D15": true,
+   "D16": true,
+   "D17": true,
+   "D18": true,
+   "D19": true,
+   "M1": true,
+   "M2": false,
+   "M3": true,
+   "M4": true,
+   "M5": true,
+   "M6": true,
+   "M7": true,
+   "M8": true,
+   "M9": true,
+   "M10": true,
+   "M11": true,
+   "M12": true,
+   "M13": true,
+   "M14": true,
+   "M15": true,
+   "M16": true,
+   "M17": true,
+   "M18": true,
+   "M19": true,
+   "M20": true,
+   "M21": true,
+   "M22": true,
+   "M23": true,
+   "M24": false,
+   "M25": true,
+   "M26": true,
+   "M27": true,
+   "M28": true,
+   "M29": true,
+   "M30": true,
+   "M31": true,
+   "M32": true,
+   "M33": true
+  },
+  "hybrid": {
+   "D1": true,
+   "D2": true,
+   "D3": true,
+   "D4": true,
+   "D5": true,
+   "D6": true,
+   "D7": true,
+   "D8": true,
+   "D9": true,
+   "D10": true,
+   "D11": true,
+   "D12": true,
+   "D13": true,
+   "D14": true,
+   "D15": true,
+   "D16": true,
+   "D17": true,
+   "D18": true,
+   "D19": true,
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true,
+   "M5": true,
+   "M6": true,
+   "M7": true,
+   "M8": true,
+   "M9": true,
+   "M10": true,
+   "M11": true,
+   "M12": true,
+   "M13": true,
+   "M14": true,
+   "M15": true,
+   "M16": true,
+   "M17": true,
+   "M18": true,
+   "M19": true,
+   "M20": true,
+   "M21": true,
+   "M22": true,
+   "M23": true,
+   "M24": true,
+   "M25": false,
+   "M26": true,
+   "M27": true,
+   "M28": true,
+   "M29": true,
+   "M30": true,
+   "M31": true,
+   "M32": true,
+   "M33": true
+  }
+ },
+ "fact_ranks": {
+  "M1": {
+   "similarity": [
+    8,
+    1
+   ],
+   "chain": [
+    4,
+    1
+   ]
+  },
+  "M2": {
+   "similarity": [
+    3,
+    48
+   ],
+   "chain": [
+    2,
+    6
+   ]
+  },
+  "M3": {
+   "similarity": [
+    1,
+    18
+   ],
+   "chain": [
+    1,
+    2
+   ]
+  },
+  "M4": {
+   "similarity": [
+    4,
+    8
+   ],
+   "chain": [
+    1,
+    3
+   ]
+  },
+  "M5": {
+   "similarity": [
+    2,
+    13
+   ],
+   "chain": [
+    1,
+    3
+   ]
+  },
+  "M6": {
+   "similarity": [
+    2,
+    21
+   ],
+   "chain": [
+    1,
+    6
+   ]
+  },
+  "M7": {
+   "similarity": [
+    3,
+    7
+   ],
+   "chain": [
+    2,
+    5
+   ]
+  },
+  "M8": {
+   "similarity": [
+    1,
+    32
+   ],
+   "chain": [
+    1,
+    5
+   ]
+  },
+  "M9": {
+   "similarity": [
+    1,
+    77
+   ],
+   "chain": [
+    1,
+    8
+   ]
+  },
+  "M10": {
+   "similarity": [
+    1,
+    4,
+    null
+   ],
+   "chain": [
+    1,
+    2,
+    null
+   ]
+  },
+  "M11": {
+   "similarity": [
+    1,
+    2
+   ],
+   "chain": [
+    1,
+    2
+   ]
+  },
+  "M12": {
+   "similarity": [
+    5,
+    1,
+    2
+   ],
+   "chain": [
+    1,
+    2,
+    4
+   ]
+  },
+  "M13": {
+   "similarity": [
+    1,
+    5
+   ],
+   "chain": [
+    1,
+    4
+   ]
+  },
+  "M14": {
+   "similarity": [
+    1,
+    4
+   ],
+   "chain": [
+    1,
+    2
+   ]
+  },
+  "M15": {
+   "similarity": [
+    1,
+    29
+   ],
+   "chain": [
+    1,
+    4
+   ]
+  },
+  "M16": {
+   "similarity": [
+    1,
+    25
+   ],
+   "chain": [
+    1,
+    6
+   ]
+  },
+  "M17": {
+   "similarity": [
+    null,
+    null
+   ],
+   "chain": [
+    null,
+    null
+   ]
+  },
+  "M18": {
+   "similarity": [
+    1,
+    7
+   ],
+   "chain": [
+    1,
+    2
+   ]
+  },
+  "M19": {
+   "similarity": [
+    1,
+    28
+   ],
+   "chain": [
+    1,
+    15
+   ]
+  },
+  "M20": {
+   "similarity": [
+    4,
+    31
+   ],
+   "chain": [
+    2,
+    13
+   ]
+  },
+  "M21": {
+   "similarity": [
+    2,
+    34
+   ],
+   "chain": [
+    1,
+    5
+   ]
+  },
+  "M22": {
+   "similarity": [
+    3,
+    13
+   ],
+   "chain": [
+    1,
+    4
+   ]
+  },
+  "M23": {
+   "similarity": [
+    1,
+    10,
+    null
+   ],
+   "chain": [
+    1,
+    2,
+    null
+   ]
+  },
+  "M24": {
+   "similarity": [
+    11,
+    40
+   ],
+   "chain": [
+    4,
+    24
+   ]
+  },
+  "M25": {
+   "similarity": [
+    7,
+    40,
+    null
+   ],
+   "chain": [
+    3,
+    22,
+    null
+   ]
+  },
+  "M26": {
+   "similarity": [
+    1,
+    11
+   ],
+   "chain": [
+    1,
+    5
+   ]
+  },
+  "M27": {
+   "similarity": [
+    1,
+    8
+   ],
+   "chain": [
+    1,
+    4
+   ]
+  },
+  "M28": {
+   "similarity": [
+    1,
+    27
+   ],
+   "chain": [
+    1,
+    10
+   ]
+  },
+  "M29": {
+   "similarity": [
+    7,
+    1,
+    9
+   ],
+   "chain": [
+    5,
+    6,
+    8
+   ]
+  },
+  "M30": {
+   "similarity": [
+    1,
+    20
+   ],
+   "chain": [
+    1,
+    4
+   ]
+  },
+  "M31": {
+   "similarity": [
+    3,
+    7
+   ],
+   "chain": [
+    2,
+    5
+   ]
+  },
+  "M32": {
+   "similarity": [
+    1,
+    5
+   ],
+   "chain": [
+    1,
+    2
+   ]
+  },
+  "M33": {
+   "similarity": [
+    1,
+    5
+   ],
+   "chain": [
+    1,
+    2
+   ]
+  }
+ },
+ "chain_found": {
+  "similarity": {
+   "5": 6,
+   "10": 13,
+   "20": 18,
+   "30": 23
+  },
+  "chain": {
+   "5": 20,
+   "10": 26,
+   "20": 28,
+   "30": 29
+  }
+ },
+ "chain_questions": 33
+}

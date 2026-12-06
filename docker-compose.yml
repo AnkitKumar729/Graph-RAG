@@ -1,0 +1,55 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    ports:
+      - "127.0.0.1:8000:8000"   # this computer only: the API has no login
+    volumes:
+      - ./backend:/app
+      - ./data:/app/data
+    # LLM settings (LLM_API_KEY, LLM_MODEL, LLM_BASE_URL) come from backend/.env
+    env_file:
+      - ./backend/.env
+    environment:
+      - GRAPH_BACKEND=neo4j
+      - NEO4J_URI=bolt://neo4j:7687
+      - NEO4J_USERNAME=neo4j
+      - NEO4J_PASSWORD=graphrag_password
+      - CHROMA_PATH=/app/data/chroma
+      - LOCAL_GRAPH_PATH=/app/data/graph/knowledge_graph.json
+      - EXTRACTION_CACHE_PATH=/app/data/cache/extractions.jsonl
+    depends_on:
+      neo4j:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    environment:
+      # the Vite dev server proxies /api to the backend container
+      - VITE_API_TARGET=http://backend:8000
+    depends_on:
+      - backend
+
+  neo4j:
+    image: neo4j:5.26
+    ports:
+      - "127.0.0.1:7474:7474"   # this computer only: the password below is in the README
+      - "127.0.0.1:7687:7687"
+    environment:
+      - NEO4J_AUTH=neo4j/graphrag_password
+    volumes:
+      - neo4j_data:/data
+    healthcheck:
+      test: ["CMD", "cypher-shell", "-u", "neo4j", "-p", "graphrag_password", "RETURN 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 10
+
+volumes:
+  neo4j_data:

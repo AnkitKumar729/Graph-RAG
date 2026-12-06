@@ -1,0 +1,13 @@
+{
+ "retrieval_ms": {
+  "vector": {
+   "median_ms": 5.8,
+   "max_ms": 13.3
+  },
+  "hybrid": {
+   "median_ms": 38.2,
+   "max_ms": 69.1
+  }
+ },
+ "note": "retrieval only (no LLM), top-2 chunks, 66 questions, MacBook Air M2"
+}

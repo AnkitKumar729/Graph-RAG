@@ -1,0 +1,10 @@
+# Secrets
+backend/.env
+
+# Environments and build output
+backend/venv/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+.pytest_cache/
+.DS_Store
